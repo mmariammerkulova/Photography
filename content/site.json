@@ -1,7 +1,7 @@
 {
  "title": "Maria Merkulova",
  "domain": "mariamerkulova.com",
- "description": "Photographs by Maria Merkulova: fashion and editorial work from Washington, DC, a zine made in Abu Dhabi, and the chapters since.",
+ "description": "Photographs by Maria Merkulova: fashion and editorial work from Washington, DC, and the chapters since.",
  "tagline": "Photographs from the places I have lived, kept here as a record of the work and of the years it was made in.",
  "opening": [
   {
@@ -15,7 +15,7 @@
   }
  ],
  "about": [
-  "I was born in Latvia, grew up in Russia, and lived in the United States and in Abu Dhabi before settling near Lisbon.",
+  "Hi! I'm a former photographer, born in Latvia. I grew up in Russia, and lived in the United States and in Abu Dhabi before settling near Lisbon.",
   "In Washington I photographed fashion, beauty and product work between 2017 and 2019, some of it for magazines. In Abu Dhabi I made a small black-and-white zine about its buildings and the desert around them. The chapters that follow are added as they happen."
  ],
  "links": [
@@ -36,6 +36,21 @@
    "period": "Washington, DC, 2017–2019",
    "kind": "flush",
    "rows": [
+    {
+     "type": "full",
+     "zoom": true,
+     "photos": [
+      {
+       "file": "fashion/fashion-11",
+       "w": 1600,
+       "h": 2400,
+       "orientation": "portrait",
+       "caption": "",
+       "alt": "Face in gold light with closed eyes and gold make-up, hands at the cheeks",
+       "focus": "center 38%"
+      }
+     ]
+    },
     {
      "type": "pair",
      "photos": [
@@ -75,21 +90,6 @@
        "orientation": "portrait",
        "caption": "",
        "alt": "Portrait in profile against red, a large pale dahlia tucked behind the ear"
-      }
-     ]
-    },
-    {
-     "type": "full",
-     "zoom": true,
-     "photos": [
-      {
-       "file": "fashion/fashion-11",
-       "w": 1600,
-       "h": 2400,
-       "orientation": "portrait",
-       "caption": "",
-       "alt": "Face in gold light with closed eyes and gold make-up, hands at the cheeks",
-       "focus": "center 38%"
       }
      ]
     },
@@ -254,6 +254,15 @@
    ],
    "photos": [
     {
+     "file": "fashion/fashion-11",
+     "w": 1600,
+     "h": 2400,
+     "orientation": "portrait",
+     "caption": "",
+     "alt": "Face in gold light with closed eyes and gold make-up, hands at the cheeks",
+     "focus": "center 38%"
+    },
+    {
      "file": "fashion/fashion-02",
      "w": 1714,
      "h": 2400,
@@ -284,15 +293,6 @@
      "orientation": "portrait",
      "caption": "",
      "alt": "Portrait in profile against red, a large pale dahlia tucked behind the ear"
-    },
-    {
-     "file": "fashion/fashion-11",
-     "w": 1600,
-     "h": 2400,
-     "orientation": "portrait",
-     "caption": "",
-     "alt": "Face in gold light with closed eyes and gold make-up, hands at the cheeks",
-     "focus": "center 38%"
     },
     {
      "file": "fashion/fashion-04",
@@ -418,163 +418,10 @@
    ],
    "layout": "flush",
    "intro": ""
-  },
-  {
-   "slug": "abu-dhabi",
-   "title": "Abu Dhabi",
-   "note": "A zine",
-   "kind": "zine",
-   "intro": "A black-and-white zine about the city's buildings and the desert around them, shown page by page.",
-   "photos": [
-    {
-     "file": "abu-dhabi/abu-dhabi-01",
-     "w": 595,
-     "h": 842,
-     "orientation": "portrait",
-     "caption": "",
-     "alt": "Zine cover: desert grass against rippled sand, titled Abu Dhabi"
-    },
-    {
-     "file": "abu-dhabi/abu-dhabi-02",
-     "w": 595,
-     "h": 842,
-     "orientation": "portrait",
-     "caption": "",
-     "alt": "Page 2 of the Abu Dhabi zine"
-    },
-    {
-     "file": "abu-dhabi/abu-dhabi-03",
-     "w": 595,
-     "h": 842,
-     "orientation": "portrait",
-     "caption": "",
-     "alt": "Page 3 of the Abu Dhabi zine"
-    },
-    {
-     "file": "abu-dhabi/abu-dhabi-04",
-     "w": 595,
-     "h": 842,
-     "orientation": "portrait",
-     "caption": "",
-     "alt": "Page 4 of the Abu Dhabi zine"
-    },
-    {
-     "file": "abu-dhabi/abu-dhabi-05",
-     "w": 595,
-     "h": 842,
-     "orientation": "portrait",
-     "caption": "",
-     "alt": "Page 5 of the Abu Dhabi zine"
-    },
-    {
-     "file": "abu-dhabi/abu-dhabi-06",
-     "w": 595,
-     "h": 842,
-     "orientation": "portrait",
-     "caption": "",
-     "alt": "Page 6 of the Abu Dhabi zine"
-    },
-    {
-     "file": "abu-dhabi/abu-dhabi-07",
-     "w": 595,
-     "h": 842,
-     "orientation": "portrait",
-     "caption": "",
-     "alt": "Page 7 of the Abu Dhabi zine"
-    },
-    {
-     "file": "abu-dhabi/abu-dhabi-08",
-     "w": 595,
-     "h": 842,
-     "orientation": "portrait",
-     "caption": "",
-     "alt": "Page 8 of the Abu Dhabi zine"
-    },
-    {
-     "file": "abu-dhabi/abu-dhabi-09",
-     "w": 595,
-     "h": 842,
-     "orientation": "portrait",
-     "caption": "",
-     "alt": "Page 9 of the Abu Dhabi zine"
-    },
-    {
-     "file": "abu-dhabi/abu-dhabi-10",
-     "w": 595,
-     "h": 842,
-     "orientation": "portrait",
-     "caption": "",
-     "alt": "Page 10 of the Abu Dhabi zine"
-    },
-    {
-     "file": "abu-dhabi/abu-dhabi-11",
-     "w": 595,
-     "h": 842,
-     "orientation": "portrait",
-     "caption": "",
-     "alt": "Page 11 of the Abu Dhabi zine"
-    },
-    {
-     "file": "abu-dhabi/abu-dhabi-12",
-     "w": 595,
-     "h": 842,
-     "orientation": "portrait",
-     "caption": "",
-     "alt": "Page 12 of the Abu Dhabi zine"
-    },
-    {
-     "file": "abu-dhabi/abu-dhabi-13",
-     "w": 595,
-     "h": 842,
-     "orientation": "portrait",
-     "caption": "",
-     "alt": "Page 13 of the Abu Dhabi zine"
-    },
-    {
-     "file": "abu-dhabi/abu-dhabi-14",
-     "w": 595,
-     "h": 842,
-     "orientation": "portrait",
-     "caption": "",
-     "alt": "Page 14 of the Abu Dhabi zine"
-    },
-    {
-     "file": "abu-dhabi/abu-dhabi-15",
-     "w": 595,
-     "h": 842,
-     "orientation": "portrait",
-     "caption": "",
-     "alt": "Page 15 of the Abu Dhabi zine"
-    },
-    {
-     "file": "abu-dhabi/abu-dhabi-16",
-     "w": 595,
-     "h": 842,
-     "orientation": "portrait",
-     "caption": "",
-     "alt": "Page 16 of the Abu Dhabi zine"
-    },
-    {
-     "file": "abu-dhabi/abu-dhabi-17",
-     "w": 595,
-     "h": 842,
-     "orientation": "portrait",
-     "caption": "",
-     "alt": "Page 17 of the Abu Dhabi zine"
-    },
-    {
-     "file": "abu-dhabi/abu-dhabi-18",
-     "w": 595,
-     "h": 842,
-     "orientation": "portrait",
-     "caption": "",
-     "alt": "Page 18 of the Abu Dhabi zine"
-    }
-   ]
   }
  ],
  "cover": {
-  "top_left": "Photographs, Lisbon",
+  "top_left": "Now in Lisbon",
   "bottom_right": "Fashion and personal work since 2017",
   "tone": "dark"
  }

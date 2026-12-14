@@ -1,553 +1,553 @@
 {
- "title": "Maria Merkulova",
- "domain": "mariamerkulova.com",
- "description": "Photographs by Maria Merkulova: fashion and editorial work from Washington, DC, and the chapters since.",
- "tagline": "Images from when I was a photographer, moved around the globe and now keep for reference. New chapters added as I go.",
- "opening": [
-  {
-   "file": "cover/cover-01",
-   "w": 1600,
-   "h": 2400,
-   "orientation": "portrait",
-   "alt": "Close portrait in yellow light, eyes painted open on closed eyelids and a smile drawn past the lips",
-   "caption": "",
-   "focus": "center 22%"
-  }
- ],
- "about": [
-  "Hi! I'm a former photographer, born in Latvia. I grew up in Russia, and lived in the United States and in Abu Dhabi before settling near Lisbon.",
-  "In Washington I photographed fashion, beauty and product work between 2017 and 2019, some of it for magazines. In Abu Dhabi I made a small black-and-white zine about its buildings and the desert around them. The chapters that follow are added as they happen."
- ],
- "links": [
-  {
-   "label": "Instagram",
-   "url": "https://www.instagram.com/merkulova.maria/"
-  },
-  {
-   "label": "Substack",
-   "url": "https://substack.com/@mariamerkulova"
-  }
- ],
- "sections": [
-  {
-   "slug": "fashion",
-   "title": "Fashion",
-   "note": "Editorial, beauty and product work",
-   "period": "Washington, DC, 2017–2019",
-   "kind": "flush",
-   "rows": [
+  "title": "Maria Merkulova",
+  "domain": "mariamerkulova.com",
+  "description": "Photographs by Maria Merkulova: fashion and editorial work from Washington, DC, and the chapters since.",
+  "tagline": "A reference archive of fashion work and life chapters.",
+  "opening": [
     {
-     "type": "full",
-     "zoom": true,
-     "photos": [
-      {
-       "file": "fashion/fashion-11",
-       "w": 1600,
-       "h": 2400,
-       "orientation": "portrait",
-       "caption": "",
-       "alt": "Face in gold light with closed eyes and gold make-up, hands at the cheeks",
-       "focus": "center 38%"
-      }
-     ]
-    },
-    {
-     "type": "pair",
-     "photos": [
-      {
-       "file": "fashion/fashion-07",
-       "w": 1600,
-       "h": 2400,
-       "orientation": "portrait",
-       "caption": "",
-       "alt": "Two models in black coats and rubber boots in a white corner, one perched on a plinth"
-      },
-      {
-       "file": "fashion/fashion-28",
-       "w": 1600,
-       "h": 2400,
-       "orientation": "portrait",
-       "alt": "Two models in ivory knit and pale silk at a glass door marked Pull",
-       "caption": "",
-       "nudge": {
-        "scale": 1.119,
-        "x": -2.8,
-        "y": -2.0
-       }
-      }
-     ]
-    },
-    {
-     "type": "pair",
-     "photos": [
-      {
-       "file": "fashion/fashion-19",
-       "w": 1600,
-       "h": 2400,
-       "orientation": "portrait",
-       "caption": "",
-       "alt": "Two models in long red and yellow tulle dresses on a city rooftop"
-      },
-      {
-       "file": "fashion/fashion-29",
-       "w": 1600,
-       "h": 2400,
-       "orientation": "portrait",
-       "alt": "Two red-haired models leaning together in pale dresses against a shop window",
-       "caption": "",
-       "nudge": {
-        "scale": 1.066,
-        "x": 1.4,
-        "y": -1.9
-       }
-      }
-     ]
-    },
-    {
-     "type": "pair",
-     "photos": [
-      {
-       "file": "fashion/fashion-25",
-       "w": 1600,
-       "h": 2400,
-       "orientation": "portrait",
-       "alt": "Black-and-white: woman with a mass of curls in a black mesh dress, leaning out of a wicker armchair",
-       "caption": "",
-       "nudge": {
-        "scale": 1.119,
-        "x": -1.4,
-        "y": 1.5
-       }
-      },
-      {
-       "file": "fashion/fashion-26",
-       "w": 1600,
-       "h": 2400,
-       "orientation": "portrait",
-       "alt": "Black-and-white portrait of a young woman with long dark hair in a white T-shirt",
-       "caption": "",
-       "nudge": {
-        "scale": 1.095,
-        "x": 1.9,
-        "y": -1.7
-       }
-      }
-     ]
-    },
-    {
-     "type": "trio",
-     "photos": [
-      {
-       "file": "fashion/fashion-27",
-       "w": 2400,
-       "h": 2400,
-       "orientation": "square",
-       "alt": "Close portrait in a black mesh hood with grey-black lips, in warm low light",
-       "caption": "",
-       "nudge": {
-        "scale": 1.082,
-        "x": -2.2,
-        "y": 1.0
-       }
-      },
-      {
-       "file": "fashion/fashion-08",
-       "w": 1600,
-       "h": 2400,
-       "orientation": "portrait",
-       "caption": "",
-       "alt": "Profile in near darkness lit by green light, a green hair clip in a long ponytail"
-      },
-      {
-       "file": "fashion/fashion-04",
-       "w": 1855,
-       "h": 2400,
-       "orientation": "portrait",
-       "caption": "",
-       "alt": "Portrait with a black bob and dark lips, a yellow ribbon tied at the neck, against a painted sky"
-      }
-     ]
-    },
-    {
-     "type": "pair",
-     "photos": [
-      {
-       "file": "fashion/fashion-01",
-       "w": 1600,
-       "h": 2400,
-       "orientation": "portrait",
-       "caption": "",
-       "alt": "Portrait in profile against red, a large pale dahlia tucked behind the ear"
-      },
-      {
-       "file": "fashion/fashion-09",
-       "w": 1500,
-       "h": 2250,
-       "orientation": "portrait",
-       "caption": "",
-       "alt": "Profile against warm orange, a woven gold earring"
-      }
-     ]
-    },
-    {
-     "type": "pair",
-     "photos": [
-      {
-       "file": "fashion/fashion-12",
-       "w": 890,
-       "h": 1334,
-       "orientation": "portrait",
-       "caption": "",
-       "alt": "Blonde model in a red sheer turtleneck, red lips, hands at the head"
-      },
-      {
-       "file": "fashion/fashion-13",
-       "w": 1600,
-       "h": 2400,
-       "orientation": "portrait",
-       "caption": "",
-       "alt": "Profile with a low bun and pink scarf at the throat, fingertips at the chin"
-      }
-     ]
-    },
-    {
-     "type": "full",
-     "zoom": true,
-     "photos": [
-      {
-       "file": "fashion/fashion-10",
-       "w": 1855,
-       "h": 2400,
-       "orientation": "portrait",
-       "caption": "",
-       "alt": "Face under a clear sheet mask with painted black and red hair strands",
-       "focus": "center 42%"
-      }
-     ]
-    },
-    {
-     "type": "pair",
-     "photos": [
-      {
-       "file": "fashion/fashion-16",
-       "w": 1600,
-       "h": 2400,
-       "orientation": "portrait",
-       "caption": "",
-       "alt": "Man leaning on a café table beside a pot of pink flowers, one curl on his forehead"
-      },
-      {
-       "file": "fashion/fashion-14",
-       "w": 1920,
-       "h": 2400,
-       "orientation": "portrait",
-       "caption": "",
-       "alt": "Two gold wire brooches on the lapels of a camel coat"
-      }
-     ]
-    },
-    {
-     "type": "pair",
-     "photos": [
-      {
-       "file": "fashion/fashion-15",
-       "w": 1600,
-       "h": 2400,
-       "orientation": "portrait",
-       "caption": "",
-       "alt": "Pink lisianthus stems lying on a pale pink surface with a pearl earring"
-      },
-      {
-       "file": "fashion/fashion-18",
-       "w": 1600,
-       "h": 2400,
-       "orientation": "portrait",
-       "caption": "",
-       "alt": "Woman walking barefoot in a long linen dress, face tilted up"
-      }
-     ]
-    },
-    {
-     "type": "print",
-     "label": "In print",
-     "photos": [
-      {
-       "file": "fashion/fashion-20",
-       "w": 1650,
-       "h": 2150,
-       "orientation": "portrait",
-       "caption": "LYUN, issue 2, February 2019",
-       "alt": "Magazine page from LYUN: two models in black coats in a white corner"
-      },
-      {
-       "file": "fashion/fashion-21",
-       "w": 1650,
-       "h": 2150,
-       "orientation": "portrait",
-       "caption": "LYUN, issue 2, February 2019",
-       "alt": "Magazine page from LYUN: two models in a stairwell, one in a mouse-ear hat"
-      },
-      {
-       "file": "fashion/fashion-24",
-       "w": 1841,
-       "h": 2400,
-       "orientation": "portrait",
-       "caption": "Volant, issue 11",
-       "alt": "Magazine page from Volant: woman in a sundress on a busy New York street"
-      }
-     ]
-    },
-    {
-     "type": "print",
-     "photos": [
-      {
-       "file": "fashion/fashion-22",
-       "w": 2400,
-       "h": 1564,
-       "orientation": "landscape",
-       "caption": "",
-       "alt": "Magazine spread: models in theatrical crowns and patterned costumes"
-      },
-      {
-       "file": "fashion/fashion-23",
-       "w": 2400,
-       "h": 1564,
-       "orientation": "landscape",
-       "caption": "",
-       "alt": "Magazine spread: models in red hats and appliquéd coats"
-      }
-     ]
+      "file": "cover/cover-01",
+      "w": 1600,
+      "h": 2400,
+      "orientation": "portrait",
+      "alt": "Close portrait in yellow light, eyes painted open on closed eyelids and a smile drawn past the lips",
+      "caption": "",
+      "focus": "center 22%"
     }
-   ],
-   "photos": [
+  ],
+  "about": [
+    "Hi! I'm a former photographer, born in Latvia. I grew up in Russia, and lived in the United States and in Abu Dhabi before settling near Lisbon.",
+    "In Washington I photographed fashion, beauty and product work between 2017 and 2019, some of it for magazines. In Abu Dhabi I made a small black-and-white zine about its buildings and the desert around them. The chapters that follow are added as they happen."
+  ],
+  "links": [
     {
-     "file": "fashion/fashion-11",
-     "w": 1600,
-     "h": 2400,
-     "orientation": "portrait",
-     "caption": "",
-     "alt": "Face in gold light with closed eyes and gold make-up, hands at the cheeks",
-     "focus": "center 38%"
+      "label": "Instagram",
+      "url": "https://www.instagram.com/merkulova.maria/"
     },
     {
-     "file": "fashion/fashion-07",
-     "w": 1600,
-     "h": 2400,
-     "orientation": "portrait",
-     "caption": "",
-     "alt": "Two models in black coats and rubber boots in a white corner, one perched on a plinth"
-    },
-    {
-     "file": "fashion/fashion-28",
-     "w": 1600,
-     "h": 2400,
-     "orientation": "portrait",
-     "alt": "Two models in ivory knit and pale silk at a glass door marked Pull",
-     "caption": "",
-     "nudge": {
-      "scale": 1.119,
-      "x": -2.8,
-      "y": -2.0
-     }
-    },
-    {
-     "file": "fashion/fashion-19",
-     "w": 1600,
-     "h": 2400,
-     "orientation": "portrait",
-     "caption": "",
-     "alt": "Two models in long red and yellow tulle dresses on a city rooftop"
-    },
-    {
-     "file": "fashion/fashion-29",
-     "w": 1600,
-     "h": 2400,
-     "orientation": "portrait",
-     "alt": "Two red-haired models leaning together in pale dresses against a shop window",
-     "caption": "",
-     "nudge": {
-      "scale": 1.066,
-      "x": 1.4,
-      "y": -1.9
-     }
-    },
-    {
-     "file": "fashion/fashion-25",
-     "w": 1600,
-     "h": 2400,
-     "orientation": "portrait",
-     "alt": "Black-and-white: woman with a mass of curls in a black mesh dress, leaning out of a wicker armchair",
-     "caption": "",
-     "nudge": {
-      "scale": 1.119,
-      "x": -1.4,
-      "y": 1.5
-     }
-    },
-    {
-     "file": "fashion/fashion-26",
-     "w": 1600,
-     "h": 2400,
-     "orientation": "portrait",
-     "alt": "Black-and-white portrait of a young woman with long dark hair in a white T-shirt",
-     "caption": "",
-     "nudge": {
-      "scale": 1.095,
-      "x": 1.9,
-      "y": -1.7
-     }
-    },
-    {
-     "file": "fashion/fashion-27",
-     "w": 2400,
-     "h": 2400,
-     "orientation": "square",
-     "alt": "Close portrait in a black mesh hood with grey-black lips, in warm low light",
-     "caption": "",
-     "nudge": {
-      "scale": 1.082,
-      "x": -2.2,
-      "y": 1.0
-     }
-    },
-    {
-     "file": "fashion/fashion-08",
-     "w": 1600,
-     "h": 2400,
-     "orientation": "portrait",
-     "caption": "",
-     "alt": "Profile in near darkness lit by green light, a green hair clip in a long ponytail"
-    },
-    {
-     "file": "fashion/fashion-04",
-     "w": 1855,
-     "h": 2400,
-     "orientation": "portrait",
-     "caption": "",
-     "alt": "Portrait with a black bob and dark lips, a yellow ribbon tied at the neck, against a painted sky"
-    },
-    {
-     "file": "fashion/fashion-01",
-     "w": 1600,
-     "h": 2400,
-     "orientation": "portrait",
-     "caption": "",
-     "alt": "Portrait in profile against red, a large pale dahlia tucked behind the ear"
-    },
-    {
-     "file": "fashion/fashion-09",
-     "w": 1500,
-     "h": 2250,
-     "orientation": "portrait",
-     "caption": "",
-     "alt": "Profile against warm orange, a woven gold earring"
-    },
-    {
-     "file": "fashion/fashion-12",
-     "w": 890,
-     "h": 1334,
-     "orientation": "portrait",
-     "caption": "",
-     "alt": "Blonde model in a red sheer turtleneck, red lips, hands at the head"
-    },
-    {
-     "file": "fashion/fashion-13",
-     "w": 1600,
-     "h": 2400,
-     "orientation": "portrait",
-     "caption": "",
-     "alt": "Profile with a low bun and pink scarf at the throat, fingertips at the chin"
-    },
-    {
-     "file": "fashion/fashion-10",
-     "w": 1855,
-     "h": 2400,
-     "orientation": "portrait",
-     "caption": "",
-     "alt": "Face under a clear sheet mask with painted black and red hair strands",
-     "focus": "center 42%"
-    },
-    {
-     "file": "fashion/fashion-16",
-     "w": 1600,
-     "h": 2400,
-     "orientation": "portrait",
-     "caption": "",
-     "alt": "Man leaning on a café table beside a pot of pink flowers, one curl on his forehead"
-    },
-    {
-     "file": "fashion/fashion-14",
-     "w": 1920,
-     "h": 2400,
-     "orientation": "portrait",
-     "caption": "",
-     "alt": "Two gold wire brooches on the lapels of a camel coat"
-    },
-    {
-     "file": "fashion/fashion-15",
-     "w": 1600,
-     "h": 2400,
-     "orientation": "portrait",
-     "caption": "",
-     "alt": "Pink lisianthus stems lying on a pale pink surface with a pearl earring"
-    },
-    {
-     "file": "fashion/fashion-18",
-     "w": 1600,
-     "h": 2400,
-     "orientation": "portrait",
-     "caption": "",
-     "alt": "Woman walking barefoot in a long linen dress, face tilted up"
-    },
-    {
-     "file": "fashion/fashion-20",
-     "w": 1650,
-     "h": 2150,
-     "orientation": "portrait",
-     "caption": "LYUN, issue 2, February 2019",
-     "alt": "Magazine page from LYUN: two models in black coats in a white corner"
-    },
-    {
-     "file": "fashion/fashion-21",
-     "w": 1650,
-     "h": 2150,
-     "orientation": "portrait",
-     "caption": "LYUN, issue 2, February 2019",
-     "alt": "Magazine page from LYUN: two models in a stairwell, one in a mouse-ear hat"
-    },
-    {
-     "file": "fashion/fashion-24",
-     "w": 1841,
-     "h": 2400,
-     "orientation": "portrait",
-     "caption": "Volant, issue 11",
-     "alt": "Magazine page from Volant: woman in a sundress on a busy New York street"
-    },
-    {
-     "file": "fashion/fashion-22",
-     "w": 2400,
-     "h": 1564,
-     "orientation": "landscape",
-     "caption": "",
-     "alt": "Magazine spread: models in theatrical crowns and patterned costumes"
-    },
-    {
-     "file": "fashion/fashion-23",
-     "w": 2400,
-     "h": 1564,
-     "orientation": "landscape",
-     "caption": "",
-     "alt": "Magazine spread: models in red hats and appliquéd coats"
+      "label": "Substack",
+      "url": "https://substack.com/@mariamerkulova"
     }
-   ],
-   "layout": "flush",
-   "intro": ""
+  ],
+  "sections": [
+    {
+      "slug": "fashion",
+      "title": "Fashion",
+      "note": "Editorial, beauty and product work",
+      "period": "Washington, DC, 2017–2019",
+      "kind": "flush",
+      "rows": [
+        {
+          "type": "full",
+          "zoom": true,
+          "photos": [
+            {
+              "file": "fashion/fashion-11",
+              "w": 1600,
+              "h": 2400,
+              "orientation": "portrait",
+              "caption": "",
+              "alt": "Face in gold light with closed eyes and gold make-up, hands at the cheeks",
+              "focus": "center 38%"
+            }
+          ]
+        },
+        {
+          "type": "pair",
+          "photos": [
+            {
+              "file": "fashion/fashion-07",
+              "w": 1600,
+              "h": 2400,
+              "orientation": "portrait",
+              "caption": "",
+              "alt": "Two models in black coats and rubber boots in a white corner, one perched on a plinth"
+            },
+            {
+              "file": "fashion/fashion-28",
+              "w": 1600,
+              "h": 2400,
+              "orientation": "portrait",
+              "alt": "Two models in ivory knit and pale silk at a glass door marked Pull",
+              "caption": "",
+              "nudge": {
+                "scale": 1.119,
+                "x": -2.8,
+                "y": -2.0
+              }
+            }
+          ]
+        },
+        {
+          "type": "pair",
+          "photos": [
+            {
+              "file": "fashion/fashion-19",
+              "w": 1600,
+              "h": 2400,
+              "orientation": "portrait",
+              "caption": "",
+              "alt": "Two models in long red and yellow tulle dresses on a city rooftop"
+            },
+            {
+              "file": "fashion/fashion-29",
+              "w": 1600,
+              "h": 2400,
+              "orientation": "portrait",
+              "alt": "Two red-haired models leaning together in pale dresses against a shop window",
+              "caption": "",
+              "nudge": {
+                "scale": 1.066,
+                "x": 1.4,
+                "y": -1.9
+              }
+            }
+          ]
+        },
+        {
+          "type": "pair",
+          "photos": [
+            {
+              "file": "fashion/fashion-25",
+              "w": 1600,
+              "h": 2400,
+              "orientation": "portrait",
+              "alt": "Black-and-white: woman with a mass of curls in a black mesh dress, leaning out of a wicker armchair",
+              "caption": "",
+              "nudge": {
+                "scale": 1.119,
+                "x": -1.4,
+                "y": 1.5
+              }
+            },
+            {
+              "file": "fashion/fashion-26",
+              "w": 1600,
+              "h": 2400,
+              "orientation": "portrait",
+              "alt": "Black-and-white portrait of a young woman with long dark hair in a white T-shirt",
+              "caption": "",
+              "nudge": {
+                "scale": 1.095,
+                "x": 1.9,
+                "y": -1.7
+              }
+            }
+          ]
+        },
+        {
+          "type": "trio",
+          "photos": [
+            {
+              "file": "fashion/fashion-27",
+              "w": 2400,
+              "h": 2400,
+              "orientation": "square",
+              "alt": "Close portrait in a black mesh hood with grey-black lips, in warm low light",
+              "caption": "",
+              "nudge": {
+                "scale": 1.082,
+                "x": -2.2,
+                "y": 1.0
+              }
+            },
+            {
+              "file": "fashion/fashion-08",
+              "w": 1600,
+              "h": 2400,
+              "orientation": "portrait",
+              "caption": "",
+              "alt": "Profile in near darkness lit by green light, a green hair clip in a long ponytail"
+            },
+            {
+              "file": "fashion/fashion-04",
+              "w": 1855,
+              "h": 2400,
+              "orientation": "portrait",
+              "caption": "",
+              "alt": "Portrait with a black bob and dark lips, a yellow ribbon tied at the neck, against a painted sky"
+            }
+          ]
+        },
+        {
+          "type": "pair",
+          "photos": [
+            {
+              "file": "fashion/fashion-01",
+              "w": 1600,
+              "h": 2400,
+              "orientation": "portrait",
+              "caption": "",
+              "alt": "Portrait in profile against red, a large pale dahlia tucked behind the ear"
+            },
+            {
+              "file": "fashion/fashion-09",
+              "w": 1500,
+              "h": 2250,
+              "orientation": "portrait",
+              "caption": "",
+              "alt": "Profile against warm orange, a woven gold earring"
+            }
+          ]
+        },
+        {
+          "type": "pair",
+          "photos": [
+            {
+              "file": "fashion/fashion-12",
+              "w": 890,
+              "h": 1334,
+              "orientation": "portrait",
+              "caption": "",
+              "alt": "Blonde model in a red sheer turtleneck, red lips, hands at the head"
+            },
+            {
+              "file": "fashion/fashion-13",
+              "w": 1600,
+              "h": 2400,
+              "orientation": "portrait",
+              "caption": "",
+              "alt": "Profile with a low bun and pink scarf at the throat, fingertips at the chin"
+            }
+          ]
+        },
+        {
+          "type": "full",
+          "zoom": true,
+          "photos": [
+            {
+              "file": "fashion/fashion-10",
+              "w": 1855,
+              "h": 2400,
+              "orientation": "portrait",
+              "caption": "",
+              "alt": "Face under a clear sheet mask with painted black and red hair strands",
+              "focus": "center 42%"
+            }
+          ]
+        },
+        {
+          "type": "pair",
+          "photos": [
+            {
+              "file": "fashion/fashion-16",
+              "w": 1600,
+              "h": 2400,
+              "orientation": "portrait",
+              "caption": "",
+              "alt": "Man leaning on a café table beside a pot of pink flowers, one curl on his forehead"
+            },
+            {
+              "file": "fashion/fashion-14",
+              "w": 1920,
+              "h": 2400,
+              "orientation": "portrait",
+              "caption": "",
+              "alt": "Two gold wire brooches on the lapels of a camel coat"
+            }
+          ]
+        },
+        {
+          "type": "pair",
+          "photos": [
+            {
+              "file": "fashion/fashion-15",
+              "w": 1600,
+              "h": 2400,
+              "orientation": "portrait",
+              "caption": "",
+              "alt": "Pink lisianthus stems lying on a pale pink surface with a pearl earring"
+            },
+            {
+              "file": "fashion/fashion-18",
+              "w": 1600,
+              "h": 2400,
+              "orientation": "portrait",
+              "caption": "",
+              "alt": "Woman walking barefoot in a long linen dress, face tilted up"
+            }
+          ]
+        },
+        {
+          "type": "print",
+          "label": "In print",
+          "photos": [
+            {
+              "file": "fashion/fashion-20",
+              "w": 1650,
+              "h": 2150,
+              "orientation": "portrait",
+              "caption": "LYUN, issue 2, February 2019",
+              "alt": "Magazine page from LYUN: two models in black coats in a white corner"
+            },
+            {
+              "file": "fashion/fashion-21",
+              "w": 1650,
+              "h": 2150,
+              "orientation": "portrait",
+              "caption": "LYUN, issue 2, February 2019",
+              "alt": "Magazine page from LYUN: two models in a stairwell, one in a mouse-ear hat"
+            },
+            {
+              "file": "fashion/fashion-24",
+              "w": 1841,
+              "h": 2400,
+              "orientation": "portrait",
+              "caption": "Volant, issue 11",
+              "alt": "Magazine page from Volant: woman in a sundress on a busy New York street"
+            }
+          ]
+        },
+        {
+          "type": "print",
+          "photos": [
+            {
+              "file": "fashion/fashion-22",
+              "w": 2400,
+              "h": 1564,
+              "orientation": "landscape",
+              "caption": "",
+              "alt": "Magazine spread: models in theatrical crowns and patterned costumes"
+            },
+            {
+              "file": "fashion/fashion-23",
+              "w": 2400,
+              "h": 1564,
+              "orientation": "landscape",
+              "caption": "",
+              "alt": "Magazine spread: models in red hats and appliquéd coats"
+            }
+          ]
+        }
+      ],
+      "photos": [
+        {
+          "file": "fashion/fashion-11",
+          "w": 1600,
+          "h": 2400,
+          "orientation": "portrait",
+          "caption": "",
+          "alt": "Face in gold light with closed eyes and gold make-up, hands at the cheeks",
+          "focus": "center 38%"
+        },
+        {
+          "file": "fashion/fashion-07",
+          "w": 1600,
+          "h": 2400,
+          "orientation": "portrait",
+          "caption": "",
+          "alt": "Two models in black coats and rubber boots in a white corner, one perched on a plinth"
+        },
+        {
+          "file": "fashion/fashion-28",
+          "w": 1600,
+          "h": 2400,
+          "orientation": "portrait",
+          "alt": "Two models in ivory knit and pale silk at a glass door marked Pull",
+          "caption": "",
+          "nudge": {
+            "scale": 1.119,
+            "x": -2.8,
+            "y": -2.0
+          }
+        },
+        {
+          "file": "fashion/fashion-19",
+          "w": 1600,
+          "h": 2400,
+          "orientation": "portrait",
+          "caption": "",
+          "alt": "Two models in long red and yellow tulle dresses on a city rooftop"
+        },
+        {
+          "file": "fashion/fashion-29",
+          "w": 1600,
+          "h": 2400,
+          "orientation": "portrait",
+          "alt": "Two red-haired models leaning together in pale dresses against a shop window",
+          "caption": "",
+          "nudge": {
+            "scale": 1.066,
+            "x": 1.4,
+            "y": -1.9
+          }
+        },
+        {
+          "file": "fashion/fashion-25",
+          "w": 1600,
+          "h": 2400,
+          "orientation": "portrait",
+          "alt": "Black-and-white: woman with a mass of curls in a black mesh dress, leaning out of a wicker armchair",
+          "caption": "",
+          "nudge": {
+            "scale": 1.119,
+            "x": -1.4,
+            "y": 1.5
+          }
+        },
+        {
+          "file": "fashion/fashion-26",
+          "w": 1600,
+          "h": 2400,
+          "orientation": "portrait",
+          "alt": "Black-and-white portrait of a young woman with long dark hair in a white T-shirt",
+          "caption": "",
+          "nudge": {
+            "scale": 1.095,
+            "x": 1.9,
+            "y": -1.7
+          }
+        },
+        {
+          "file": "fashion/fashion-27",
+          "w": 2400,
+          "h": 2400,
+          "orientation": "square",
+          "alt": "Close portrait in a black mesh hood with grey-black lips, in warm low light",
+          "caption": "",
+          "nudge": {
+            "scale": 1.082,
+            "x": -2.2,
+            "y": 1.0
+          }
+        },
+        {
+          "file": "fashion/fashion-08",
+          "w": 1600,
+          "h": 2400,
+          "orientation": "portrait",
+          "caption": "",
+          "alt": "Profile in near darkness lit by green light, a green hair clip in a long ponytail"
+        },
+        {
+          "file": "fashion/fashion-04",
+          "w": 1855,
+          "h": 2400,
+          "orientation": "portrait",
+          "caption": "",
+          "alt": "Portrait with a black bob and dark lips, a yellow ribbon tied at the neck, against a painted sky"
+        },
+        {
+          "file": "fashion/fashion-01",
+          "w": 1600,
+          "h": 2400,
+          "orientation": "portrait",
+          "caption": "",
+          "alt": "Portrait in profile against red, a large pale dahlia tucked behind the ear"
+        },
+        {
+          "file": "fashion/fashion-09",
+          "w": 1500,
+          "h": 2250,
+          "orientation": "portrait",
+          "caption": "",
+          "alt": "Profile against warm orange, a woven gold earring"
+        },
+        {
+          "file": "fashion/fashion-12",
+          "w": 890,
+          "h": 1334,
+          "orientation": "portrait",
+          "caption": "",
+          "alt": "Blonde model in a red sheer turtleneck, red lips, hands at the head"
+        },
+        {
+          "file": "fashion/fashion-13",
+          "w": 1600,
+          "h": 2400,
+          "orientation": "portrait",
+          "caption": "",
+          "alt": "Profile with a low bun and pink scarf at the throat, fingertips at the chin"
+        },
+        {
+          "file": "fashion/fashion-10",
+          "w": 1855,
+          "h": 2400,
+          "orientation": "portrait",
+          "caption": "",
+          "alt": "Face under a clear sheet mask with painted black and red hair strands",
+          "focus": "center 42%"
+        },
+        {
+          "file": "fashion/fashion-16",
+          "w": 1600,
+          "h": 2400,
+          "orientation": "portrait",
+          "caption": "",
+          "alt": "Man leaning on a café table beside a pot of pink flowers, one curl on his forehead"
+        },
+        {
+          "file": "fashion/fashion-14",
+          "w": 1920,
+          "h": 2400,
+          "orientation": "portrait",
+          "caption": "",
+          "alt": "Two gold wire brooches on the lapels of a camel coat"
+        },
+        {
+          "file": "fashion/fashion-15",
+          "w": 1600,
+          "h": 2400,
+          "orientation": "portrait",
+          "caption": "",
+          "alt": "Pink lisianthus stems lying on a pale pink surface with a pearl earring"
+        },
+        {
+          "file": "fashion/fashion-18",
+          "w": 1600,
+          "h": 2400,
+          "orientation": "portrait",
+          "caption": "",
+          "alt": "Woman walking barefoot in a long linen dress, face tilted up"
+        },
+        {
+          "file": "fashion/fashion-20",
+          "w": 1650,
+          "h": 2150,
+          "orientation": "portrait",
+          "caption": "LYUN, issue 2, February 2019",
+          "alt": "Magazine page from LYUN: two models in black coats in a white corner"
+        },
+        {
+          "file": "fashion/fashion-21",
+          "w": 1650,
+          "h": 2150,
+          "orientation": "portrait",
+          "caption": "LYUN, issue 2, February 2019",
+          "alt": "Magazine page from LYUN: two models in a stairwell, one in a mouse-ear hat"
+        },
+        {
+          "file": "fashion/fashion-24",
+          "w": 1841,
+          "h": 2400,
+          "orientation": "portrait",
+          "caption": "Volant, issue 11",
+          "alt": "Magazine page from Volant: woman in a sundress on a busy New York street"
+        },
+        {
+          "file": "fashion/fashion-22",
+          "w": 2400,
+          "h": 1564,
+          "orientation": "landscape",
+          "caption": "",
+          "alt": "Magazine spread: models in theatrical crowns and patterned costumes"
+        },
+        {
+          "file": "fashion/fashion-23",
+          "w": 2400,
+          "h": 1564,
+          "orientation": "landscape",
+          "caption": "",
+          "alt": "Magazine spread: models in red hats and appliquéd coats"
+        }
+      ],
+      "layout": "flush",
+      "intro": ""
+    }
+  ],
+  "cover": {
+    "top_left": "Now in Lisbon",
+    "bottom_right": "Fashion and personal work since 2017",
+    "tone": "dark",
+    "role": "Photographer"
   }
- ],
- "cover": {
-  "top_left": "Now in Lisbon",
-  "bottom_right": "Fashion and personal work since 2017",
-  "tone": "dark",
-  "role": "Photographer"
- }
 }

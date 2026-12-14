@@ -47,14 +47,6 @@
      "type": "pair",
      "photos": [
       {
-       "file": "fashion/fashion-03",
-       "w": 1600,
-       "h": 2400,
-       "orientation": "portrait",
-       "caption": "",
-       "alt": "Portrait in a gold headdress and gold leaf on the brows, against deep blue"
-      },
-      {
        "file": "fashion/fashion-02",
        "w": 1714,
        "h": 2400,
@@ -267,14 +259,6 @@
     }
    ],
    "photos": [
-    {
-     "file": "fashion/fashion-03",
-     "w": 1600,
-     "h": 2400,
-     "orientation": "portrait",
-     "caption": "",
-     "alt": "Portrait in a gold headdress and gold leaf on the brows, against deep blue"
-    },
     {
      "file": "fashion/fashion-02",
      "w": 1714,

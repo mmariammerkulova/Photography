@@ -38,3 +38,18 @@
   });
   dlg.addEventListener("close", () => { img.removeAttribute("src"); opener?.focus(); });
 })();
+
+// Always open the home page on the cover: no restored scroll position, and a
+// reload drops any #section left in the address. Links that point at a section
+// from another page (chapter -> #contents) still land where they point.
+(() => {
+  if (!document.body.classList.contains("home")) return;
+  if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+  const nav = performance.getEntriesByType && performance.getEntriesByType("navigation")[0];
+  const fromOtherPage = nav && nav.type === "navigate" && document.referrer && new URL(document.referrer).pathname !== location.pathname;
+  if (location.hash && fromOtherPage) return;
+  if (location.hash) history.replaceState(null, "", location.pathname + location.search);
+  const top = () => window.scrollTo(0, 0);
+  top();
+  window.addEventListener("load", top, { once: true });
+})();

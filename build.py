@@ -243,8 +243,20 @@ def render_page(pg, base, n, sec, side):
     return f'<div class="pg pg-{kind} {side}">{figs}{cap}{num}</div>'
 
 
+def resolve_spreads(spreads, photos):
+    """Hand-written spreads name photos by their number in the chapter (1-based)."""
+    def fix(pg):
+        pg = dict(pg)
+        pg["photos"] = [photos[x - 1] if isinstance(x, int) else x for x in pg.get("photos", [])]
+        return pg
+    out = []
+    for sp in spreads:
+        out.append({k: fix(v) for k, v in sp.items()})
+    return out
+
+
 def render_zine_chapter(sec, base):
-    spreads = sec.get("spreads") or zine_spreads(sec["photos"])
+    spreads = resolve_spreads(sec["spreads"], sec["photos"]) if sec.get("spreads") else zine_spreads(sec["photos"])
     out, n = [], 1
     for sp in spreads:
         if "full" in sp:

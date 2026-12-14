@@ -60,7 +60,7 @@ Labels are sentence case. No tracked capitals as eyebrows, no monospace labels.
 - **Contents list**: numbered (chapters are a real sequence), serif titles, note and count on the right, three-photo peek on hover.
 - **Flush grid** (fashion): pairs at 4:5, trios at 2:3, edge to edge, no gaps; full-width "zoomed" close crops at 16:9.
 - **Print band**: tearsheets and spreads as objects on `--night`, label "In print".
-- **Zine spread** (chapters): two A-ratio pages (1 : 1.414) side by side with a spine shadow, on `--canvas`. Page kinds: `text`, `bleed`, `inset`, `small`, `stack`, `blank`; a landscape can run across a `full` spread.
+- **Zine spread** (chapters): two A-ratio pages (1 : 1.414) side by side with a spine shadow, on `--canvas`. Page kinds: `text`, `bleed`, `inset`, `small`, `stack`, `stamp` (one small photo alone mid-page, the place for low-resolution files), `blank`; a landscape can run across a `full` spread.
 - **Collage band**: photos floating at different sizes on white, some running off the page edge (the earlier chapter style, still available).
 - **Viewer**: full-screen photo on the page colour, arrow keys move within the section.
 

@@ -217,6 +217,8 @@ p { margin: 0 0 1em; }
 .pg-small .pg-photo { right: 12%; bottom: 13%; width: 44%; aspect-ratio: 3 / 4; }
 .pg-stack .pg-photo:nth-of-type(1) { left: 9%; top: 8%; width: 54%; aspect-ratio: 3 / 4; }
 .pg-stack .pg-photo:nth-of-type(2) { right: 8%; bottom: 10%; width: 48%; aspect-ratio: 3 / 4; z-index: 1; }
+/* a stamp: one small photo alone in the middle of an empty page */
+.pg-stamp .pg-photo { left: 50%; top: 45%; translate: -50% -50%; width: 30%; aspect-ratio: 3 / 4; }
 /* words get a whole page and wide margins, so they never touch a photo */
 .pg-words { position: absolute; inset: 14% 15% 18% 15%; display: flex; flex-direction: column; }
 .pg-words h2 { font-family: var(--serif); font-size: clamp(2rem, 4.2vw, 3.8rem); line-height: 1; margin-bottom: 0.5em; }
@@ -231,6 +233,8 @@ p { margin: 0 0 1em; }
 .pg.l .pg-n { left: 7%; }
 .pg.r .pg-n, .pg.both .pg-n { right: 7%; }
 .pg-bleed .pg-n { display: none; }
+/* on a right-hand stacked page the lower photo fills the bottom corner */
+.pg-stack.r .pg-n { top: 5.5%; bottom: auto; }
 .ground-off-black .spread { box-shadow: 0 0 0 1px #222220, 0 24px 48px -30px rgba(0,0,0,.8); }
 .ground-off-black .pg.l { box-shadow: inset -14px 0 18px -16px rgba(0,0,0,.8); }
 .ground-off-black .pg.r { box-shadow: inset 14px 0 18px -16px rgba(0,0,0,.8); }

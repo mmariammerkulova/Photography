@@ -3,14 +3,24 @@
  "domain": "mariamerkulova.com",
  "description": "Photographs by Maria Merkulova: fashion and editorial work, press pictures from Washington, DC, a zine made in Abu Dhabi, and the chapters since.",
  "tagline": "Photographs from the places I have lived, kept here as a record of the work and of the years it was made in.",
- "opening": {
-  "file": "fashion/fashion-19",
-  "w": 1600,
-  "h": 2400,
-  "orientation": "portrait",
-  "caption": "",
-  "alt": "Two models in long red and yellow tulle dresses on a city rooftop"
- },
+ "opening": [
+  {
+   "file": "fashion/fashion-19",
+   "w": 1600,
+   "h": 2400,
+   "orientation": "portrait",
+   "caption": "",
+   "alt": "Two models in long red and yellow tulle dresses on a city rooftop"
+  },
+  {
+   "file": "fashion/fashion-01",
+   "w": 1600,
+   "h": 2400,
+   "orientation": "portrait",
+   "caption": "",
+   "alt": "Portrait in profile against red, a large pale dahlia tucked behind the ear"
+  }
+ ],
  "about": [
   "I was born in Latvia, grew up in Russia, and lived in the United States and in Abu Dhabi before settling near Lisbon.",
   "In Washington I photographed fashion, beauty and product work between 2017 and 2019, some of it for magazines, and the city's social movements for the press. In Abu Dhabi I made a small black-and-white zine about its buildings and the desert around them. The chapters that follow are added as they happen."
@@ -31,33 +41,10 @@
    "title": "Fashion",
    "note": "Editorial, beauty and product work",
    "period": "Washington, DC, 2017–2019",
-   "kind": "feature",
+   "kind": "flush",
    "rows": [
     {
      "type": "pair",
-     "stagger": true,
-     "photos": [
-      {
-       "file": "fashion/fashion-01",
-       "w": 1600,
-       "h": 2400,
-       "orientation": "portrait",
-       "caption": "",
-       "alt": "Portrait in profile against red, a large pale dahlia tucked behind the ear"
-      },
-      {
-       "file": "fashion/fashion-02",
-       "w": 1714,
-       "h": 2400,
-       "orientation": "portrait",
-       "caption": "",
-       "alt": "Close portrait with wet hair across the face and green eye make-up, against green"
-      }
-     ]
-    },
-    {
-     "type": "single",
-     "side": "left",
      "photos": [
       {
        "file": "fashion/fashion-03",
@@ -66,6 +53,14 @@
        "orientation": "portrait",
        "caption": "",
        "alt": "Portrait in a gold headdress and gold leaf on the brows, against deep blue"
+      },
+      {
+       "file": "fashion/fashion-02",
+       "w": 1714,
+       "h": 2400,
+       "orientation": "portrait",
+       "caption": "",
+       "alt": "Close portrait with wet hair across the face and green eye make-up, against green"
       }
      ]
     },
@@ -120,20 +115,6 @@
      ]
     },
     {
-     "type": "single",
-     "side": "right",
-     "photos": [
-      {
-       "file": "fashion/fashion-10",
-       "w": 1855,
-       "h": 2400,
-       "orientation": "portrait",
-       "caption": "",
-       "alt": "Face under a clear sheet mask with painted black and red hair strands"
-      }
-     ]
-    },
-    {
      "type": "trio",
      "photos": [
       {
@@ -164,8 +145,15 @@
     },
     {
      "type": "pair",
-     "stagger": true,
      "photos": [
+      {
+       "file": "fashion/fashion-10",
+       "w": 1855,
+       "h": 2400,
+       "orientation": "portrait",
+       "caption": "",
+       "alt": "Face under a clear sheet mask with painted black and red hair strands"
+      },
       {
        "file": "fashion/fashion-13",
        "w": 1600,
@@ -173,7 +161,12 @@
        "orientation": "portrait",
        "caption": "",
        "alt": "Profile with a low bun and pink scarf at the throat, fingertips at the chin"
-      },
+      }
+     ]
+    },
+    {
+     "type": "pair",
+     "photos": [
       {
        "file": "fashion/fashion-16",
        "w": 1600,
@@ -181,12 +174,7 @@
        "orientation": "portrait",
        "caption": "",
        "alt": "Man leaning on a café table beside a pot of pink flowers, one curl on his forehead"
-      }
-     ]
-    },
-    {
-     "type": "pair",
-     "photos": [
+      },
       {
        "file": "fashion/fashion-14",
        "w": 1920,
@@ -194,7 +182,12 @@
        "orientation": "portrait",
        "caption": "",
        "alt": "Two gold wire brooches on the lapels of a camel coat"
-      },
+      }
+     ]
+    },
+    {
+     "type": "trio",
+     "photos": [
       {
        "file": "fashion/fashion-15",
        "w": 1600,
@@ -202,13 +195,7 @@
        "orientation": "portrait",
        "caption": "",
        "alt": "Pink lisianthus stems lying on a pale pink surface with a pearl earring"
-      }
-     ]
-    },
-    {
-     "type": "pair",
-     "stagger": true,
-     "photos": [
+      },
       {
        "file": "fashion/fashion-17",
        "w": 1600,
@@ -228,11 +215,8 @@
      ]
     },
     {
-     "type": "text",
-     "text": "Some of this work ran in print. These are the pages as they appeared."
-    },
-    {
-     "type": "trio",
+     "type": "print",
+     "label": "In print",
      "photos": [
       {
        "file": "fashion/fashion-20",
@@ -261,8 +245,7 @@
      ]
     },
     {
-     "type": "wide",
-     "side": "left",
+     "type": "print",
      "photos": [
       {
        "file": "fashion/fashion-22",
@@ -271,13 +254,7 @@
        "orientation": "landscape",
        "caption": "",
        "alt": "Magazine spread: models in theatrical crowns and patterned costumes"
-      }
-     ]
-    },
-    {
-     "type": "wide",
-     "side": "right",
-     "photos": [
+      },
       {
        "file": "fashion/fashion-23",
        "w": 2400,
@@ -291,12 +268,12 @@
    ],
    "photos": [
     {
-     "file": "fashion/fashion-01",
+     "file": "fashion/fashion-03",
      "w": 1600,
      "h": 2400,
      "orientation": "portrait",
      "caption": "",
-     "alt": "Portrait in profile against red, a large pale dahlia tucked behind the ear"
+     "alt": "Portrait in a gold headdress and gold leaf on the brows, against deep blue"
     },
     {
      "file": "fashion/fashion-02",
@@ -305,14 +282,6 @@
      "orientation": "portrait",
      "caption": "",
      "alt": "Close portrait with wet hair across the face and green eye make-up, against green"
-    },
-    {
-     "file": "fashion/fashion-03",
-     "w": 1600,
-     "h": 2400,
-     "orientation": "portrait",
-     "caption": "",
-     "alt": "Portrait in a gold headdress and gold leaf on the brows, against deep blue"
     },
     {
      "file": "fashion/fashion-05",
@@ -355,14 +324,6 @@
      "alt": "Profile in near darkness lit by green light, a green hair clip in a long ponytail"
     },
     {
-     "file": "fashion/fashion-10",
-     "w": 1855,
-     "h": 2400,
-     "orientation": "portrait",
-     "caption": "",
-     "alt": "Face under a clear sheet mask with painted black and red hair strands"
-    },
-    {
      "file": "fashion/fashion-09",
      "w": 1500,
      "h": 2250,
@@ -385,6 +346,14 @@
      "orientation": "portrait",
      "caption": "",
      "alt": "Blonde model in a red sheer turtleneck, red lips, hands at the head"
+    },
+    {
+     "file": "fashion/fashion-10",
+     "w": 1855,
+     "h": 2400,
+     "orientation": "portrait",
+     "caption": "",
+     "alt": "Face under a clear sheet mask with painted black and red hair strands"
     },
     {
      "file": "fashion/fashion-13",
@@ -474,7 +443,9 @@
      "caption": "",
      "alt": "Magazine spread: models in red hats and appliquéd coats"
     }
-   ]
+   ],
+   "layout": "flush",
+   "intro": ""
   },
   {
    "slug": "washington-dc",
@@ -636,5 +607,10 @@
     }
    ]
   }
- ]
+ ],
+ "cover": {
+  "top_left": "Photographs, Lisbon",
+  "bottom_right": "Fashion, press and personal work since 2017",
+  "kana": "マリア・メルクロワ"
+ }
 }

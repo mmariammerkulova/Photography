@@ -1,14 +1,20 @@
 #!/usr/bin/env python3
 """Build the static site in docs/ from content/.
 
-  content/site.json          the home page: opening photo, about text and the
-                             three original sections (fashion, DC, Abu Dhabi)
+  content/site.json          the home page: cover photos and labels, about
+                             text, and the original sections in order
   content/chapters/*.json    one file per life chapter, ordered by "order"
 
-A chapter lists its photos; if it has no "rows", the layout is worked out
-from the photos' shapes (see autolayout). Write "rows" by hand to override.
+Layouts
+  "collage"  (chapter default) photos float at different sizes on white,
+             some running off the page edge, like an editorial lookbook
+  "flush"    photos edge to edge with no gaps, in pairs and trios
+  "magazine" wide/single/pair/trio rows with margins and captions beside
 
-Row types: full, wide, single, pair, trio, text.
+A section or chapter can carry hand-written "rows" instead; row types:
+  full, pair, trio (flush or magazine), wide, single (magazine),
+  print (printed pages shown as objects on black), text.
+
 Run:  python3 build.py
 """
 import html
@@ -37,21 +43,22 @@ def has_small(p):
     return (DOCS / "photos" / f"{p['file']}-sm.jpg").exists()
 
 
-def img_tag(p, base, sizes="100vw", eager=False):
+def img_tag(p, base, sizes="100vw", eager=False, cls=""):
     big = f"{base}photos/{p['file']}.jpg"
+    srcset = ""
     if has_small(p):
-        srcset = f' srcset="{base}photos/{p["file"]}-sm.jpg {round(p["w"] * 1200 / max(p["w"], p["h"]))}w, {big} {p["w"]}w" sizes="{sizes}"'
-    else:
-        srcset = ""
+        sw = round(p["w"] * 1200 / max(p["w"], p["h"]))
+        srcset = f' srcset="{base}photos/{p["file"]}-sm.jpg {sw}w, {big} {p["w"]}w" sizes="{sizes}"'
     load = 'fetchpriority="high"' if eager else 'loading="lazy" decoding="async"'
-    return (f'<img src="{big}"{srcset} width="{p["w"]}" height="{p["h"]}" '
+    c = f' class="{cls}"' if cls else ""
+    pos = f' style="object-position:{e(p["focus"])}"' if p.get("focus") else ""
+    return (f'<img{c} src="{big}"{srcset} width="{p["w"]}" height="{p["h"]}"{pos} '
             f'alt="{e(p.get("alt"))}" {load}>')
 
 
 def zoomable(p, base, sizes, eager=False):
-    """An image that opens full size; plain link without JavaScript."""
-    cap = e(p.get("caption"))
-    return (f'<a class="zoom" href="{base}photos/{p["file"]}.jpg" data-caption="{cap}">'
+    """An image that opens full size; a plain link without JavaScript."""
+    return (f'<a class="zoom" href="{base}photos/{p["file"]}.jpg" data-caption="{e(p.get("caption"))}">'
             f'{img_tag(p, base, sizes, eager)}</a>')
 
 
@@ -59,12 +66,45 @@ def caption(p):
     return f'<figcaption>{e(p["caption"])}</figcaption>' if p.get("caption") else ""
 
 
-# ---------------------------------------------------------------- layout
+# ---------------------------------------------------------------- automatic layouts
 
-def autolayout(photos):
-    """Magazine rhythm from photo shapes: big openers, wide landscapes that
-    swing left and right, portraits in staggered pairs or beside captions,
-    and a full-bleed photo every few rows to let the page breathe."""
+# Collage bands: (start column of 12, span, drop in vw). Start 1 or an end at
+# column 13 runs the photo off the page edge, as in an editorial lookbook.
+BANDS = [
+    [(1, 4, 0), (6, 3, 9), (10, 4, 3)],
+    [(2, 5, 0), (8, 4, 12)],
+    [(5, 4, 4)],
+    [(1, 3, 8), (5, 4, 0), (10, 3, 14)],
+    [(3, 4, 0), (9, 4, 7)],
+    [(7, 5, 0)],
+    [(1, 5, 5), (8, 3, 0)],
+]
+
+
+def collage(photos):
+    rows, i, b = [], 0, 0
+    while i < len(photos):
+        slots = BANDS[b % len(BANDS)]
+        band = []
+        for (start, span, drop) in slots:
+            if i >= len(photos):
+                break
+            p = photos[i]
+            s = shape(p)
+            if s in ("landscape", "panorama"):
+                span = min(span + 2, 7)
+            if start + span > 13:
+                start = 13 - span
+            band.append({"photo": p, "start": start, "span": span, "drop": drop})
+            i += 1
+        rows.append({"type": "band", "items": band})
+        b += 1
+    return rows
+
+
+def magazine(photos):
+    """Wide landscapes that swing left and right, portraits in staggered
+    pairs or beside captions, a full-bleed photo every few rows."""
     rows, i, swing, since_full = [], 0, 0, 0
     n = len(photos)
     while i < n:
@@ -72,24 +112,17 @@ def autolayout(photos):
         s = shape(p)
         nxt = [shape(q) for q in photos[i + 1:i + 3]]
         if i == 0:
-            if s in ("landscape", "panorama"):
-                rows.append({"type": "full", "photos": [p]}); since_full = 0
-            else:
-                rows.append({"type": "single", "side": "right", "photos": [p]})
+            rows.append({"type": "full", "photos": [p]} if s in ("landscape", "panorama")
+                        else {"type": "single", "side": "right", "photos": [p]})
             i += 1
             continue
         if s == "panorama" or (s == "landscape" and since_full >= 4):
             rows.append({"type": "full", "photos": [p]}); since_full = 0; i += 1
             continue
         if s == "landscape":
-            if nxt[:1] == ["landscape"] and len(rows) % 4 == 3:
-                rows.append({"type": "pair", "photos": [p, photos[i + 1]]}); i += 2
-            else:
-                rows.append({"type": "wide", "side": "left" if swing % 2 == 0 else "right", "photos": [p]})
-                swing += 1; i += 1
-            since_full += 1
+            rows.append({"type": "wide", "side": "left" if swing % 2 == 0 else "right", "photos": [p]})
+            swing += 1; i += 1; since_full += 1
             continue
-        # portrait or square
         if len(nxt) == 2 and all(x in ("portrait", "square") for x in nxt) and len(rows) % 3 == 2:
             rows.append({"type": "trio", "photos": photos[i:i + 3]}); i += 3
         elif nxt[:1] and nxt[0] in ("portrait", "square"):
@@ -102,6 +135,31 @@ def autolayout(photos):
     return rows
 
 
+def flush(photos):
+    """Edge to edge: landscapes full width, portraits in pairs and trios."""
+    rows, i, k = [], 0, 0
+    while i < len(photos):
+        p = photos[i]
+        if shape(p) in ("landscape", "panorama"):
+            rows.append({"type": "full", "photos": [p]}); i += 1
+            continue
+        run = []
+        while i + len(run) < len(photos) and shape(photos[i + len(run)]) not in ("landscape", "panorama") and len(run) < 3:
+            run.append(photos[i + len(run)])
+        take = 3 if (len(run) == 3 and k % 2 == 1) else min(2, len(run))
+        if take == 1:
+            rows.append({"type": "pair", "photos": run[:1]})
+        else:
+            rows.append({"type": "trio" if take == 3 else "pair", "photos": run[:take]})
+        i += take; k += 1
+    return rows
+
+
+LAYOUTS = {"collage": collage, "magazine": magazine, "flush": flush}
+
+
+# ---------------------------------------------------------------- rendering
+
 def render_rows(rows, base):
     out = []
     for r in rows:
@@ -109,6 +167,19 @@ def render_rows(rows, base):
         ps = r.get("photos", [])
         if t == "text":
             out.append(f'<div class="row row-text"><p>{e(r["text"])}</p></div>')
+        elif t == "band":
+            figs = []
+            for it in r["items"]:
+                p = it["photo"]
+                edge = " bleed-l" if it["start"] == 1 else " bleed-r" if it["start"] + it["span"] == 13 else ""
+                edge += " land" if shape(p) in ("landscape", "panorama") else ""
+                figs.append(f'<figure class="piece{edge}" style="--s:{it["start"]};--w:{it["span"]};--y:{it["drop"]}">'
+                            f'{zoomable(p, base, f"(min-width: 760px) {round(it["span"] / 12 * 100)}vw, 70vw")}{caption(p)}</figure>')
+            out.append(f'<div class="row band">{"".join(figs)}</div>')
+        elif t == "print":
+            figs = "".join(f'<figure class="object">{zoomable(p, base, "(min-width: 760px) 40vw, 80vw")}{caption(p)}</figure>' for p in ps)
+            label = f'<p class="print-label">{e(r["label"])}</p>' if r.get("label") else ""
+            out.append(f'<div class="row row-print">{label}<div class="objects">{figs}</div></div>')
         elif t == "full":
             p = ps[0]
             out.append(f'<figure class="row row-full">{zoomable(p, base, "100vw")}{caption(p)}</figure>')
@@ -119,20 +190,17 @@ def render_rows(rows, base):
         elif t == "single":
             p = ps[0]
             out.append(f'<figure class="row row-single side-{r.get("side", "right")}">'
-                       f'<div class="frame">{zoomable(p, base, "(min-width: 760px) 42vw, 100vw")}</div>'
-                       f'{caption(p)}</figure>')
-        elif t == "pair":
-            cls = "row row-pair stagger" if r.get("stagger") else "row row-pair"
-            figs = "".join(f'<figure>{zoomable(p, base, "(min-width: 760px) 46vw, 100vw")}{caption(p)}</figure>' for p in ps)
+                       f'<div class="frame">{zoomable(p, base, "(min-width: 760px) 50vw, 100vw")}</div>{caption(p)}</figure>')
+        elif t in ("pair", "trio"):
+            cls = f"row row-{t}" + (" stagger" if r.get("stagger") else "") + (" solo" if len(ps) == 1 else "")
+            vw = "33vw" if t == "trio" else "50vw"
+            figs = "".join(f'<figure>{zoomable(p, base, f"(min-width: 760px) {vw}, 100vw")}{caption(p)}</figure>' for p in ps)
             out.append(f'<div class="{cls}">{figs}</div>')
-        elif t == "trio":
-            figs = "".join(f'<figure>{zoomable(p, base, "(min-width: 760px) 30vw, 100vw")}{caption(p)}</figure>' for p in ps)
-            out.append(f'<div class="row row-trio">{figs}</div>')
     return "\n".join(out)
 
 
 def render_spreads(photos, base):
-    figs = "".join(f'<figure class="spread">{zoomable(p, base, "(min-width: 1240px) 1152px, 100vw")}{caption(p)}</figure>' for p in photos)
+    figs = "".join(f'<figure class="object spread">{zoomable(p, base, "(min-width: 1240px) 1100px, 92vw")}{caption(p)}</figure>' for p in photos)
     return f'<div class="spreads">{figs}</div>'
 
 
@@ -149,27 +217,21 @@ def render_zine(photos, base):
     out = []
     for g in groups:
         cells = "".join(
-            f'<div class="page">{zoomable(p, base, "(min-width: 760px) 40vw, 92vw")}</div>' if p else '<div class="page blank" aria-hidden="true"></div>'
-            for p in g)
+            f'<div class="page">{zoomable(p, base, "(min-width: 760px) 36vw, 88vw")}</div>' if p
+            else '<div class="page blank" aria-hidden="true"></div>' for p in g)
         out.append(f'<div class="opening">{cells}</div>')
     return f'<div class="zine">{"".join(out)}</div>'
 
 
-# ---------------------------------------------------------------- pages
-
 def count_label(sec):
     n = len(sec["photos"])
-    kind = sec.get("kind", "chapter")
-    word = {"spreads": "spreads", "zine": "pages"}.get(kind, "photographs")
-    if n == 1:
-        word = word[:-1]
-    return f"{n} {word}"
+    word = {"spreads": "spreads", "zine": "pages"}.get(sec.get("kind"), "photographs")
+    return f"{n} {word[:-1] if n == 1 else word}"
 
 
 def peek(sec, base):
-    picks = sec["photos"][:3]
-    imgs = "".join(
-        f'<img src="{base}photos/{p["file"]}{"-sm" if has_small(p) else ""}.jpg" alt="" loading="lazy">' for p in picks)
+    imgs = "".join(f'<img src="{base}photos/{p["file"]}{"-sm" if has_small(p) else ""}.jpg" alt="" loading="lazy">'
+                   for p in sec["photos"][:3])
     return f'<span class="peek" aria-hidden="true">{imgs}</span>'
 
 
@@ -184,8 +246,34 @@ def contents(entries, base):
     return f'<ol class="contents">{"".join(items)}</ol>'
 
 
-def page(title, body, base, site, description=""):
+def section_html(sec, n, base):
+    kind = sec.get("kind", "chapter")
+    layout = sec.get("layout") or ("flush" if kind == "flush" else "collage")
+    if kind == "spreads":
+        inner = render_spreads(sec["photos"], base)
+    elif kind == "zine":
+        inner = render_zine(sec["photos"], base)
+    else:
+        inner = render_rows(sec.get("rows") or LAYOUTS[layout](sec["photos"]), base)
+    dark = " dark" if kind in ("spreads", "zine") else ""
+    intro = f'<p class="s-intro">{e(sec["intro"])}</p>' if sec.get("intro") else ""
+    period = f'<span class="s-period">{e(sec["period"])}</span>' if sec.get("period") else ""
+    return f"""<section class="section kind-{kind} layout-{layout}{dark}" id="{e(sec['slug'])}" aria-labelledby="h-{e(sec['slug'])}">
+  <header class="s-head"><span class="s-n">{n}</span><h2 id="h-{e(sec['slug'])}">{e(sec['title'])}</h2>{period}{intro}</header>
+  {inner}
+</section>"""
+
+
+def page(title, body, base, site, description="", home=False):
     links = "".join(f'<li><a href="{e(l["url"])}">{e(l["label"])}</a></li>' for l in site.get("links", []))
+    mast = "" if home else f"""<header class="masthead">
+  <a class="name" href="{base}index.html">{e(site['title'])}</a>
+  <nav aria-label="Site"><ul>
+    <li><a href="{base}index.html#contents">Contents</a></li>
+    <li><a href="#about">About</a></li>
+  </ul></nav>
+</header>"""
+    cover = site["opening"][0] if isinstance(site["opening"], list) else site["opening"]
     return f"""<!doctype html>
 <html lang="en">
 <head>
@@ -194,23 +282,19 @@ def page(title, body, base, site, description=""):
 <title>{e(title)}</title>
 <meta name="description" content="{e(description or site.get('description'))}">
 <meta property="og:title" content="{e(title)}">
-<meta property="og:image" content="https://{site.get('domain', '')}/photos/{site['opening']['file']}.jpg">
+<meta property="og:image" content="https://{site.get('domain', '')}/photos/{cover['file']}.jpg">
+<link rel="preload" href="{base}assets/bodoni-moda-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="{base}assets/schibsted-grotesk-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{base}assets/style.css">
 </head>
-<body>
+<body class="{'home' if home else 'inner'}">
 <a class="skip" href="#main">Skip to the photographs</a>
-<header class="masthead">
-  <a class="name" href="{base}index.html">{e(site['title'])}</a>
-  <nav aria-label="Site"><ul>
-    <li><a href="{base}index.html#contents">Contents</a></li>
-    <li><a href="{base}index.html#about">About</a></li>
-  </ul></nav>
-</header>
+{mast}
 <main id="main">
 {body}
 </main>
 <footer class="colophon" id="about">
+  <h2 class="about-h">About</h2>
   <div class="about">{''.join(f'<p>{e(t)}</p>' for t in site.get('about', []))}</div>
   <ul class="links">{links}</ul>
 </footer>
@@ -226,33 +310,36 @@ def page(title, body, base, site, description=""):
 """
 
 
-def section_html(sec, n, base):
-    kind = sec.get("kind", "chapter")
-    if kind == "spreads":
-        inner = render_spreads(sec["photos"], base)
-    elif kind == "zine":
-        inner = render_zine(sec["photos"], base)
-    else:
-        inner = render_rows(sec.get("rows") or autolayout(sec["photos"]), base)
-    intro = f'<p class="s-intro">{e(sec["intro"])}</p>' if sec.get("intro") else ""
-    period = f'<span class="s-period">{e(sec["period"])}</span>' if sec.get("period") else ""
-    return f"""<section class="section kind-{kind}" id="{e(sec['slug'])}" aria-labelledby="h-{e(sec['slug'])}">
-  <header class="s-head"><span class="s-n">{n}</span><h2 id="h-{e(sec['slug'])}">{e(sec['title'])}</h2>{period}{intro}</header>
-  {inner}
+def cover_html(site, entries):
+    ops = site["opening"] if isinstance(site["opening"], list) else [site["opening"]]
+    photos = "".join(img_tag(p, "", f"(min-width: 760px) {100 // len(ops)}vw, 100vw", eager=(i == 0),
+                             cls="second" if i else "") for i, p in enumerate(ops))
+    lab = site.get("cover", {})
+    nav = "".join(f'<li><a href="{h}">{e(s["title"])}</a></li>' for s, h in entries[:6])
+    kana = f'<p class="kana" lang="ja">{e(lab["kana"])}</p>' if lab.get("kana") else ""
+    return f"""<section class="cover n{len(ops)}" aria-label="Introduction">
+  <div class="cover-photos">{photos}</div>
+  <div class="cover-type">
+    <p class="tl">{e(lab.get('top_left'))}</p>
+    <nav class="tr" aria-label="Site"><a href="#contents">Contents</a> <a href="#about">About</a></nav>
+    <div class="mid"><h1>{e(site['title'])}</h1>{kana}</div>
+    <ul class="bl">{nav}</ul>
+    <p class="br">{e(lab.get('bottom_right'))}</p>
+  </div>
 </section>"""
 
 
 def build():
     site = json.loads((CONTENT / "site.json").read_text())
     chapters = [json.loads(p.read_text()) for p in sorted((CONTENT / "chapters").glob("*.json"))]
-    chapters = [c for c in chapters if not c.get("draft")]
+    chapters = [c for c in chapters if not c.get("draft") and c.get("photos")]
     chapters.sort(key=lambda c: (c.get("order", 999), c["slug"]))
 
-    # clean generated html (photos stay)
     for p in [DOCS / "index.html", DOCS / "404.html"]:
         p.unlink(missing_ok=True)
     shutil.rmtree(DOCS / "chapters", ignore_errors=True)
-    (DOCS / "assets").mkdir(parents=True, exist_ok=True)
+    shutil.rmtree(DOCS / "assets", ignore_errors=True)
+    (DOCS / "assets").mkdir(parents=True)
     for f in SRC.iterdir():
         shutil.copy(f, DOCS / "assets" / f.name)
     (DOCS / ".nojekyll").write_text("")
@@ -263,11 +350,8 @@ def build():
     entries = [(s, f"#{s['slug']}") for s in sections] + [(c, f"chapters/{c['slug']}/") for c in chapters]
 
     # ---- home
-    op = site["opening"]
-    body = [f"""<section class="opening-spread" aria-label="Introduction">
-  <div class="o-photo">{img_tag(op, '', '(min-width: 760px) 58vw, 100vw', eager=True)}</div>
-  <div class="o-text"><h1>{e(site['title'])}</h1><p>{e(site['tagline'])}</p></div>
-</section>
+    body = [cover_html(site, entries),
+            f"""<section class="intro" aria-label="About this site"><p>{e(site['tagline'])}</p></section>
 <section class="toc" id="contents" aria-labelledby="h-contents">
   <h2 id="h-contents" class="toc-h">Contents</h2>
   {contents(entries, '')}
@@ -278,21 +362,23 @@ def build():
         c = chapters[0]
         body.append(f'<nav class="turn" aria-label="Next chapter"><a href="chapters/{c["slug"]}/">'
                     f'<span>Next, chapter {len(sections) + 1}</span><strong>{e(c["title"])}</strong></a></nav>')
-    (DOCS / "index.html").write_text(page(site["title"], "\n".join(body), "", site))
+    (DOCS / "index.html").write_text(page(site["title"], "\n".join(body), "", site, home=True))
 
     # ---- chapters
     for idx, c in enumerate(chapters):
         n = len(sections) + idx + 1
         base = "../../"
-        prev_href, prev_title = (("../../index.html#" + sections[-1]["slug"], sections[-1]["title"]) if idx == 0
-                                 else (f"../{chapters[idx - 1]['slug']}/", chapters[idx - 1]["title"]))
+        if idx == 0:
+            prev_href, prev_title = "../../index.html#" + sections[-1]["slug"], sections[-1]["title"]
+        else:
+            prev_href, prev_title = f"../{chapters[idx - 1]['slug']}/", chapters[idx - 1]["title"]
         nxt = chapters[idx + 1] if idx + 1 < len(chapters) else None
-        nav = f'<nav class="turn" aria-label="Chapters">'
+        nav = '<nav class="turn" aria-label="Chapters">'
         nav += f'<a class="back" href="{prev_href}"><span>Previous</span><strong>{e(prev_title)}</strong></a>'
         if nxt:
             nav += f'<a href="../{nxt["slug"]}/"><span>Next, chapter {n + 1}</span><strong>{e(nxt["title"])}</strong></a>'
         else:
-            nav += f'<a href="../../index.html#contents"><span>All chapters</span><strong>Contents</strong></a>'
+            nav += '<a href="../../index.html#contents"><span>All chapters</span><strong>Contents</strong></a>'
         nav += "</nav>"
         body = section_html(c, n, base).replace('class="section', 'class="section chapter', 1) + nav
         (DOCS / "chapters" / c["slug"]).mkdir(parents=True, exist_ok=True)

@@ -1,0 +1,185 @@
+{
+ "order": 3,
+ "slug": "walking",
+ "title": "Walking",
+ "period": "Lisbon, 2023",
+ "note": "Lisbon",
+ "intro": "",
+ "layout": "zine",
+ "ground": "off-black",
+ "tone": "mixed",
+ "crop": "off",
+ "photos": [
+  {
+   "file": "walking/walking-01",
+   "w": 1536,
+   "h": 2048,
+   "orientation": "portrait",
+   "alt": "Looking down at black lace-up shoes on a marble threshold, a sliding glass door and a doormat beyond, in black and white",
+   "caption": ""
+  },
+  {
+   "file": "walking/walking-02",
+   "w": 1586,
+   "h": 1983,
+   "orientation": "portrait",
+   "alt": "Looking down past a dark wooden door at black shoes on a doormat and Lisbon cobblestones, in black and white",
+   "caption": ""
+  },
+  {
+   "file": "walking/walking-03",
+   "w": 768,
+   "h": 1024,
+   "orientation": "portrait",
+   "alt": "Blue and white azulejo panel of a battle on horseback, framed by baroque scrollwork, titled Ourique",
+   "caption": ""
+  },
+  {
+   "file": "walking/walking-04",
+   "w": 768,
+   "h": 1024,
+   "orientation": "portrait",
+   "alt": "Looking down at black boots and a tweed coat on a doorstep beside a green door, cobblestones below",
+   "caption": ""
+  },
+  {
+   "file": "walking/walking-05",
+   "w": 2364,
+   "h": 1330,
+   "orientation": "landscape",
+   "alt": "Spiky thistle leaves with pale veins, close up, in black and white",
+   "caption": ""
+  },
+  {
+   "file": "walking/walking-06",
+   "w": 2364,
+   "h": 1330,
+   "orientation": "landscape",
+   "alt": "White plum blossom on a thin branch against a soft grey background",
+   "caption": ""
+  },
+  {
+   "file": "walking/walking-07",
+   "w": 793,
+   "h": 991,
+   "orientation": "portrait",
+   "alt": "A tiled tunnel with portraits painted on its vaulted ceiling, opening onto a lit yellow street at night",
+   "caption": ""
+  },
+  {
+   "file": "walking/walking-08",
+   "w": 1024,
+   "h": 768,
+   "orientation": "landscape",
+   "alt": "Looking up into a carved stone gothic pavilion with the sun bursting through the vault, in black and white",
+   "caption": ""
+  },
+  {
+   "file": "walking/walking-09",
+   "w": 1330,
+   "h": 2364,
+   "orientation": "portrait",
+   "alt": "A gull on a stone quay above still water, a long pier and two cable cars in the haze, in black and white",
+   "caption": ""
+  },
+  {
+   "file": "walking/walking-10",
+   "w": 1330,
+   "h": 2364,
+   "orientation": "portrait",
+   "alt": "A white house with a tiled gable, terracotta roof and a portico of two stone columns",
+   "caption": ""
+  },
+  {
+   "file": "walking/walking-11",
+   "w": 2177,
+   "h": 1444,
+   "orientation": "landscape",
+   "alt": "A robin on a stone ledge against a pale, blurred background",
+   "caption": ""
+  }
+ ],
+ "spreads": [
+  {
+   "left": {
+    "kind": "text"
+   },
+   "right": {
+    "kind": "bleed",
+    "photos": [
+     2
+    ]
+   }
+  },
+  {
+   "full": {
+    "kind": "bleed",
+    "photos": [
+     5
+    ]
+   }
+  },
+  {
+   "left": {
+    "kind": "inset",
+    "photos": [
+     3
+    ]
+   },
+   "right": {
+    "kind": "bleed",
+    "photos": [
+     1
+    ]
+   }
+  },
+  {
+   "left": {
+    "kind": "bleed",
+    "photos": [
+     9
+    ]
+   },
+   "right": {
+    "kind": "bleed",
+    "photos": [
+     10
+    ]
+   }
+  },
+  {
+   "full": {
+    "kind": "bleed",
+    "photos": [
+     6
+    ]
+   }
+  },
+  {
+   "left": {
+    "kind": "bleed",
+    "photos": [
+     4
+    ]
+   },
+   "right": {
+    "kind": "stack",
+    "photos": [
+     7,
+     8
+    ]
+   }
+  },
+  {
+   "left": {
+    "kind": "blank"
+   },
+   "right": {
+    "kind": "stamp",
+    "photos": [
+     11
+    ]
+   }
+  }
+ ]
+}

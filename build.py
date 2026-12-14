@@ -237,7 +237,7 @@ def render_page(pg, base, n, sec, side):
         words = f'<p class="pg-intro">{e(pg["text"])}</p>' if pg.get("text") else ""
         return (f'<div class="pg pg-text {side}"><div class="pg-words">'
                 f'<h2 id="h-{e(sec["slug"])}">{e(sec["title"])}</h2>{period}{intro}{words}</div>{num}</div>')
-    figs = "".join(f'<figure class="pg-photo">{zoomable(p, base, "(min-width: 760px) 50vw, 100vw")}</figure>' for p in ps)
+    figs = "".join(f'<figure class="pg-photo{" land" if p.get("orientation") == "landscape" else ""}">{zoomable(p, base, "(min-width: 760px) 50vw, 100vw")}</figure>' for p in ps)
     caps = " ".join(p["caption"] for p in ps if p.get("caption"))
     cap = f'<p class="pg-cap">{e(caps)}</p>' if caps else ""
     return f'<div class="pg pg-{kind} {side}">{figs}{cap}{num}</div>'
@@ -405,6 +405,9 @@ def page(title, body, base, site, description="", home=False, ground=""):
 <link rel="preload" href="{base}assets/dela-gothic-one-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="{base}assets/bodoni-moda-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="{base}assets/schibsted-grotesk-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="{base}assets/favicon.ico" sizes="any">
+<link rel="icon" href="{base}assets/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="{base}assets/apple-touch-icon.png">
 <link rel="stylesheet" href="{base}assets/style.css">
 </head>
 <body class="{'home' if home else 'inner'}{' ground-' + ground if ground else ''}">
@@ -464,6 +467,9 @@ def build():
     (DOCS / "assets").mkdir(parents=True)
     for f in SRC.iterdir():
         shutil.copy(f, DOCS / "assets" / f.name)
+    # browsers also ask for /favicon.ico at the root
+    if (SRC / "favicon.ico").exists():
+        shutil.copy(SRC / "favicon.ico", DOCS / "favicon.ico")
     (DOCS / ".nojekyll").write_text("")
     if site.get("domain"):
         (DOCS / "CNAME").write_text(site["domain"] + "\n")

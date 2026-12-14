@@ -1,0 +1,123 @@
+[
+  {
+    "file": "walking/walking-01",
+    "w": 1536,
+    "h": 2048,
+    "orientation": "portrait",
+    "taken": "2022-11-07T08:22:05",
+    "camera": "Apple iPhone 12 mini",
+    "source": "01.jpg",
+    "caption": "",
+    "alt": ""
+  },
+  {
+    "file": "walking/walking-02",
+    "w": 1586,
+    "h": 1983,
+    "orientation": "portrait",
+    "taken": "2022-11-17T11:36:33",
+    "camera": "Apple iPhone 12 mini",
+    "source": "02.jpg",
+    "caption": "",
+    "alt": ""
+  },
+  {
+    "file": "walking/walking-03",
+    "w": 768,
+    "h": 1024,
+    "orientation": "portrait",
+    "taken": "2022-12-26T15:09:50",
+    "camera": "Apple iPhone 12 mini",
+    "source": "03.jpg",
+    "caption": "",
+    "alt": ""
+  },
+  {
+    "file": "walking/walking-04",
+    "w": 768,
+    "h": 1024,
+    "orientation": "portrait",
+    "taken": "2022-12-29T10:43:49",
+    "camera": "Apple iPhone 12 mini",
+    "source": "04.jpg",
+    "caption": "",
+    "alt": ""
+  },
+  {
+    "file": "walking/walking-05",
+    "w": 2364,
+    "h": 1330,
+    "orientation": "landscape",
+    "taken": "2023-01-01T01:08:55",
+    "camera": "FUJIFILM X-A7",
+    "source": "05.jpg",
+    "caption": "",
+    "alt": ""
+  },
+  {
+    "file": "walking/walking-06",
+    "w": 2364,
+    "h": 1330,
+    "orientation": "landscape",
+    "taken": "2023-01-01T01:09:13",
+    "camera": "FUJIFILM X-A7",
+    "source": "06.jpg",
+    "caption": "",
+    "alt": ""
+  },
+  {
+    "file": "walking/walking-07",
+    "w": 793,
+    "h": 991,
+    "orientation": "portrait",
+    "taken": "2023-01-20T21:00:06",
+    "camera": "Apple iPhone 12 mini",
+    "source": "07.jpg",
+    "caption": "",
+    "alt": ""
+  },
+  {
+    "file": "walking/walking-08",
+    "w": 1024,
+    "h": 768,
+    "orientation": "landscape",
+    "taken": "2023-01-28T12:08:31",
+    "camera": "Apple iPhone 12 mini",
+    "source": "08.jpg",
+    "caption": "",
+    "alt": ""
+  },
+  {
+    "file": "walking/walking-09",
+    "w": 1330,
+    "h": 2364,
+    "orientation": "portrait",
+    "taken": "2023-02-04T16:47:32",
+    "camera": "FUJIFILM X-A7",
+    "source": "09.jpg",
+    "caption": "",
+    "alt": ""
+  },
+  {
+    "file": "walking/walking-10",
+    "w": 1330,
+    "h": 2364,
+    "orientation": "portrait",
+    "taken": "2023-02-05T11:01:53",
+    "camera": "FUJIFILM X-A7",
+    "source": "10.jpg",
+    "caption": "",
+    "alt": ""
+  },
+  {
+    "file": "walking/walking-11",
+    "w": 2177,
+    "h": 1444,
+    "orientation": "landscape",
+    "taken": "2023-02-05T12:26:59",
+    "camera": "FUJIFILM X-A7",
+    "source": "11.jpg",
+    "caption": "",
+    "alt": ""
+  }
+]

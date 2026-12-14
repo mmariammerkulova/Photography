@@ -333,7 +333,7 @@ def cover_html(site, entries):
     <p class="tl">{e(lab.get('top_left'))}</p>
     <nav class="tr" aria-label="Site"><a href="#contents">Contents</a> <a href="#about">About</a></nav>
     <div class="mid"><h1>{e(site['title'])}</h1>{kana}</div>
-    <ul class="bl">{nav}</ul>
+    {f'<ul class="bl">{nav}</ul>' if lab.get("nav") else ""}
     <p class="br">{e(lab.get('bottom_right'))}</p>
   </div>
 </section>"""

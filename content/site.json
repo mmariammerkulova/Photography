@@ -57,24 +57,8 @@
      ]
     },
     {
-     "type": "trio",
+     "type": "pair",
      "photos": [
-      {
-       "file": "fashion/fashion-05",
-       "w": 1600,
-       "h": 2400,
-       "orientation": "portrait",
-       "caption": "",
-       "alt": "Two models in knitwear and a mouse-ear hat leaning in a narrow stairwell"
-      },
-      {
-       "file": "fashion/fashion-06",
-       "w": 533,
-       "h": 800,
-       "orientation": "portrait",
-       "caption": "",
-       "alt": "Model in a yellow sweater and mouse-ear hat crouching on a stairwell landing"
-      },
       {
        "file": "fashion/fashion-07",
        "w": 1600,
@@ -178,7 +162,7 @@
      ]
     },
     {
-     "type": "trio",
+     "type": "pair",
      "photos": [
       {
        "file": "fashion/fashion-15",
@@ -187,14 +171,6 @@
        "orientation": "portrait",
        "caption": "",
        "alt": "Pink lisianthus stems lying on a pale pink surface with a pearl earring"
-      },
-      {
-       "file": "fashion/fashion-17",
-       "w": 1600,
-       "h": 2400,
-       "orientation": "portrait",
-       "caption": "",
-       "alt": "Woman laughing in a grey linen shirt dress, arms wrapped around herself"
       },
       {
        "file": "fashion/fashion-18",
@@ -266,22 +242,6 @@
      "orientation": "portrait",
      "caption": "",
      "alt": "Close portrait with wet hair across the face and green eye make-up, against green"
-    },
-    {
-     "file": "fashion/fashion-05",
-     "w": 1600,
-     "h": 2400,
-     "orientation": "portrait",
-     "caption": "",
-     "alt": "Two models in knitwear and a mouse-ear hat leaning in a narrow stairwell"
-    },
-    {
-     "file": "fashion/fashion-06",
-     "w": 533,
-     "h": 800,
-     "orientation": "portrait",
-     "caption": "",
-     "alt": "Model in a yellow sweater and mouse-ear hat crouching on a stairwell landing"
     },
     {
      "file": "fashion/fashion-07",
@@ -370,14 +330,6 @@
      "orientation": "portrait",
      "caption": "",
      "alt": "Pink lisianthus stems lying on a pale pink surface with a pearl earring"
-    },
-    {
-     "file": "fashion/fashion-17",
-     "w": 1600,
-     "h": 2400,
-     "orientation": "portrait",
-     "caption": "",
-     "alt": "Woman laughing in a grey linen shirt dress, arms wrapped around herself"
     },
     {
      "file": "fashion/fashion-18",

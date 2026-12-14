@@ -5,20 +5,13 @@
  "tagline": "Photographs from the places I have lived, kept here as a record of the work and of the years it was made in.",
  "opening": [
   {
-   "file": "fashion/fashion-19",
+   "file": "cover/cover-01",
    "w": 1600,
    "h": 2400,
    "orientation": "portrait",
+   "alt": "Close portrait in yellow light, eyes painted open on closed eyelids and a smile drawn past the lips",
    "caption": "",
-   "alt": "Two models in long red and yellow tulle dresses on a city rooftop"
-  },
-  {
-   "file": "fashion/fashion-01",
-   "w": 1600,
-   "h": 2400,
-   "orientation": "portrait",
-   "caption": "",
-   "alt": "Portrait in profile against red, a large pale dahlia tucked behind the ear"
+   "focus": "center 22%"
   }
  ],
  "about": [
@@ -61,6 +54,27 @@
        "orientation": "portrait",
        "caption": "",
        "alt": "Two models in black coats and rubber boots in a white corner, one perched on a plinth"
+      }
+     ]
+    },
+    {
+     "type": "pair",
+     "photos": [
+      {
+       "file": "fashion/fashion-19",
+       "w": 1600,
+       "h": 2400,
+       "orientation": "portrait",
+       "caption": "",
+       "alt": "Two models in long red and yellow tulle dresses on a city rooftop"
+      },
+      {
+       "file": "fashion/fashion-01",
+       "w": 1600,
+       "h": 2400,
+       "orientation": "portrait",
+       "caption": "",
+       "alt": "Portrait in profile against red, a large pale dahlia tucked behind the ear"
       }
      ]
     },
@@ -254,6 +268,22 @@
      "orientation": "portrait",
      "caption": "",
      "alt": "Two models in black coats and rubber boots in a white corner, one perched on a plinth"
+    },
+    {
+     "file": "fashion/fashion-19",
+     "w": 1600,
+     "h": 2400,
+     "orientation": "portrait",
+     "caption": "",
+     "alt": "Two models in long red and yellow tulle dresses on a city rooftop"
+    },
+    {
+     "file": "fashion/fashion-01",
+     "w": 1600,
+     "h": 2400,
+     "orientation": "portrait",
+     "caption": "",
+     "alt": "Portrait in profile against red, a large pale dahlia tucked behind the ear"
     },
     {
      "file": "fashion/fashion-11",
@@ -545,6 +575,7 @@
  ],
  "cover": {
   "top_left": "Photographs, Lisbon",
-  "bottom_right": "Fashion and personal work since 2017"
+  "bottom_right": "Fashion and personal work since 2017",
+  "tone": "dark"
  }
 }

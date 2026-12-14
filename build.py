@@ -284,6 +284,7 @@ def page(title, body, base, site, description="", home=False):
 <meta name="description" content="{e(description or site.get('description'))}">
 <meta property="og:title" content="{e(title)}">
 <meta property="og:image" content="https://{site.get('domain', '')}/photos/{cover['file']}.jpg">
+<link rel="preload" href="{base}assets/dela-gothic-one-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="{base}assets/bodoni-moda-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="{base}assets/schibsted-grotesk-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{base}assets/style.css">
@@ -318,7 +319,8 @@ def cover_html(site, entries):
     lab = site.get("cover", {})
     nav = "".join(f'<li><a href="{h}">{e(s["title"])}</a></li>' for s, h in entries[:6])
     kana = f'<p class="kana" lang="ja">{e(lab["kana"])}</p>' if lab.get("kana") else ""
-    return f"""<section class="cover n{len(ops)}" aria-label="Introduction">
+    tone = " tone-" + lab["tone"] if lab.get("tone") else ""
+    return f"""<section class="cover n{len(ops)}{tone}" aria-label="Introduction">
   <div class="cover-photos">{photos}</div>
   <div class="cover-type">
     <p class="tl">{e(lab.get('top_left'))}</p>

@@ -53,12 +53,7 @@
        "orientation": "portrait",
        "caption": "",
        "alt": "Close portrait with wet hair across the face and green eye make-up, against green"
-      }
-     ]
-    },
-    {
-     "type": "pair",
-     "photos": [
+      },
       {
        "file": "fashion/fashion-07",
        "w": 1600,
@@ -66,6 +61,21 @@
        "orientation": "portrait",
        "caption": "",
        "alt": "Two models in black coats and rubber boots in a white corner, one perched on a plinth"
+      }
+     ]
+    },
+    {
+     "type": "full",
+     "zoom": true,
+     "photos": [
+      {
+       "file": "fashion/fashion-11",
+       "w": 1600,
+       "h": 2400,
+       "orientation": "portrait",
+       "caption": "",
+       "alt": "Face in gold light with closed eyes and gold make-up, hands at the cheeks",
+       "focus": "center 38%"
       }
      ]
     },
@@ -102,33 +112,12 @@
        "alt": "Profile against warm orange, a woven gold earring"
       },
       {
-       "file": "fashion/fashion-11",
-       "w": 1600,
-       "h": 2400,
-       "orientation": "portrait",
-       "caption": "",
-       "alt": "Face in gold light with closed eyes and gold make-up, hands at the cheeks"
-      },
-      {
        "file": "fashion/fashion-12",
        "w": 890,
        "h": 1334,
        "orientation": "portrait",
        "caption": "",
        "alt": "Blonde model in a red sheer turtleneck, red lips, hands at the head"
-      }
-     ]
-    },
-    {
-     "type": "pair",
-     "photos": [
-      {
-       "file": "fashion/fashion-10",
-       "w": 1855,
-       "h": 2400,
-       "orientation": "portrait",
-       "caption": "",
-       "alt": "Face under a clear sheet mask with painted black and red hair strands"
       },
       {
        "file": "fashion/fashion-13",
@@ -137,6 +126,21 @@
        "orientation": "portrait",
        "caption": "",
        "alt": "Profile with a low bun and pink scarf at the throat, fingertips at the chin"
+      }
+     ]
+    },
+    {
+     "type": "full",
+     "zoom": true,
+     "photos": [
+      {
+       "file": "fashion/fashion-10",
+       "w": 1855,
+       "h": 2400,
+       "orientation": "portrait",
+       "caption": "",
+       "alt": "Face under a clear sheet mask with painted black and red hair strands",
+       "focus": "center 42%"
       }
      ]
     },
@@ -252,6 +256,15 @@
      "alt": "Two models in black coats and rubber boots in a white corner, one perched on a plinth"
     },
     {
+     "file": "fashion/fashion-11",
+     "w": 1600,
+     "h": 2400,
+     "orientation": "portrait",
+     "caption": "",
+     "alt": "Face in gold light with closed eyes and gold make-up, hands at the cheeks",
+     "focus": "center 38%"
+    },
+    {
      "file": "fashion/fashion-04",
      "w": 1855,
      "h": 2400,
@@ -276,14 +289,6 @@
      "alt": "Profile against warm orange, a woven gold earring"
     },
     {
-     "file": "fashion/fashion-11",
-     "w": 1600,
-     "h": 2400,
-     "orientation": "portrait",
-     "caption": "",
-     "alt": "Face in gold light with closed eyes and gold make-up, hands at the cheeks"
-    },
-    {
      "file": "fashion/fashion-12",
      "w": 890,
      "h": 1334,
@@ -292,20 +297,21 @@
      "alt": "Blonde model in a red sheer turtleneck, red lips, hands at the head"
     },
     {
-     "file": "fashion/fashion-10",
-     "w": 1855,
-     "h": 2400,
-     "orientation": "portrait",
-     "caption": "",
-     "alt": "Face under a clear sheet mask with painted black and red hair strands"
-    },
-    {
      "file": "fashion/fashion-13",
      "w": 1600,
      "h": 2400,
      "orientation": "portrait",
      "caption": "",
      "alt": "Profile with a low bun and pink scarf at the throat, fingertips at the chin"
+    },
+    {
+     "file": "fashion/fashion-10",
+     "w": 1855,
+     "h": 2400,
+     "orientation": "portrait",
+     "caption": "",
+     "alt": "Face under a clear sheet mask with painted black and red hair strands",
+     "focus": "center 42%"
     },
     {
      "file": "fashion/fashion-16",

@@ -131,6 +131,9 @@ p { margin: 0 0 1em; }
 .layout-flush .row figcaption { position: absolute; left: 14px; bottom: 12px; margin: 0; color: #fff; text-shadow: 0 0 12px rgba(0,0,0,.5); }
 .layout-flush .row-text { padding: clamp(40px, 7vw, 112px) var(--pad); }
 .layout-flush .row-full { padding: 0; }
+/* a portrait shown as a wide close crop, like a magazine zooming in */
+.row-full.zoomed img { aspect-ratio: 16 / 9; object-fit: cover; }
+@media (max-width: 759px) { .row-full.zoomed img { aspect-ratio: 4 / 5; } }
 
 /* printed pages as objects on black */
 .row-print { display: block; background: var(--night); color: var(--night-ink); padding: clamp(56px, 9vw, 140px) var(--pad); margin: 0; }

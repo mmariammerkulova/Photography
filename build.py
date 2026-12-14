@@ -182,7 +182,8 @@ def render_rows(rows, base):
             out.append(f'<div class="row row-print">{label}<div class="objects">{figs}</div></div>')
         elif t == "full":
             p = ps[0]
-            out.append(f'<figure class="row row-full">{zoomable(p, base, "100vw")}{caption(p)}</figure>')
+            z = " zoomed" if r.get("zoom") else ""
+            out.append(f'<figure class="row row-full{z}">{zoomable(p, base, "100vw")}{caption(p)}</figure>')
         elif t == "wide":
             p = ps[0]
             out.append(f'<figure class="row row-wide side-{r.get("side", "left")}">'

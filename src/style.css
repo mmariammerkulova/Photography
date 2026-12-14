@@ -143,6 +143,8 @@ p { margin: 0 0 1em; }
 .layout-flush .row figcaption { position: absolute; left: 14px; bottom: 12px; margin: 0; color: #fff; text-shadow: 0 0 12px rgba(0,0,0,.5); }
 .layout-flush .row-text { padding: clamp(40px, 7vw, 112px) var(--pad); }
 .layout-flush .row-full { padding: 0; }
+.layout-flush .row-print { padding: clamp(56px, 9vw, 140px) var(--pad); }
+.layout-flush .row-print + .row-print { padding-top: 0; }
 /* a portrait shown as a wide close crop, like a magazine zooming in */
 .row-full.zoomed img { aspect-ratio: 16 / 9; object-fit: cover; }
 @media (max-width: 759px) { .row-full.zoomed img { aspect-ratio: 4 / 5; } }
@@ -221,10 +223,13 @@ p { margin: 0 0 1em; }
 .pg-period { font-size: 0.8125rem; color: var(--quiet); margin-bottom: 2.4em; }
 .pg-intro { font-size: clamp(0.95rem, 1.15vw, 1.0625rem); line-height: 1.6; max-width: 30em; }
 .pg-cap { position: absolute; left: 13%; right: 30%; bottom: 6.5%; margin: 0; font-size: 0.75rem; line-height: 1.4; color: var(--quiet); }
+/* where the photos sit low, the caption goes to the free space at the top */
+.pg-small .pg-cap { top: 8%; bottom: auto; }
+.pg-stack .pg-cap { top: 8%; bottom: auto; left: 67%; right: 8%; }
 .pg-bleed .pg-cap { color: #fff; text-shadow: 0 0 10px rgba(0,0,0,.5); left: 5%; bottom: 4%; }
-.pg-n { position: absolute; bottom: 4.5%; font-size: 0.6875rem; color: var(--quiet); font-variant-numeric: tabular-nums; }
-.pg.l .pg-n { left: 6%; }
-.pg.r .pg-n, .pg.both .pg-n { right: 4%; }
+.pg-n { position: absolute; bottom: 5.5%; font-size: 0.6875rem; color: var(--quiet); font-variant-numeric: tabular-nums; }
+.pg.l .pg-n { left: 7%; }
+.pg.r .pg-n, .pg.both .pg-n { right: 7%; }
 .pg-bleed .pg-n { display: none; }
 .ground-off-black .spread { box-shadow: 0 0 0 1px #222220, 0 24px 48px -30px rgba(0,0,0,.8); }
 .ground-off-black .pg.l { box-shadow: inset -14px 0 18px -16px rgba(0,0,0,.8); }

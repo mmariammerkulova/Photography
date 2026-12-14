@@ -103,6 +103,7 @@ def main():
     ap.add_argument("--quality", type=int, default=84)
     ap.add_argument("--start", type=int, default=1, help="first number in file names")
     ap.add_argument("--keep-order", action="store_true", help="keep file-name order instead of sorting by capture date")
+    ap.add_argument("--bw", action="store_true", help="convert colour photos to black and white")
     a = ap.parse_args()
 
     src = Path(a.source)
@@ -127,6 +128,8 @@ def main():
         with Image.open(p) as im:
             im = ImageOps.exif_transpose(im)
             im = to_srgb(im)
+            if a.bw:
+                im = ImageOps.grayscale(im).convert("RGB")
             big = fit(im, a.max)
             small = fit(im, a.small)
         name = f"{a.slug}-{n:02d}"

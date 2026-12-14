@@ -164,6 +164,99 @@ def flush(photos):
 LAYOUTS = {"collage": collage, "magazine": magazine, "flush": flush}
 
 
+# ---------------------------------------------------------------- zine chapters
+
+def off_centre(photos, seed):
+    """Give every photo that has no hand-set crop a slightly-off one: a small
+    zoom and an uneven shift, repeatable for the same chapter."""
+    import random
+    for p in photos:
+        if p.get("nudge") or p.get("straight"):
+            continue
+        rng = random.Random(f"{seed}:{p['file']}")
+        p["nudge"] = {"scale": round(rng.uniform(1.05, 1.12), 3),
+                      "x": round(rng.choice([-1, 1]) * rng.uniform(1.2, 3.2), 1),
+                      "y": round(rng.choice([-1, 1]) * rng.uniform(0.8, 2.6), 1)}
+
+
+# Page kinds: bleed (photo fills the page), inset (photo inside wide margins),
+# small (a small photo low in a corner), stack (two photos overlapping),
+# text (title and words), blank. A landscape photo can run across a spread.
+PORTRAIT_SPREADS = [
+    ("bleed", 1, "bleed", 1),
+    ("small", 1, "bleed", 1),
+    ("stack", 2, "inset", 1),
+    ("bleed", 1, "small", 1),
+    ("inset", 1, "bleed", 1),
+    ("blank", 0, "inset", 1),
+]
+
+
+def zine_spreads(photos):
+    """Sequence photos into the spreads of a printed zine."""
+    spreads, i, k = [], 0, 0
+    n = len(photos)
+    # opening: words on the left, the first photo on the right
+    if n:
+        first = photos[0]
+        spreads.append({"left": {"kind": "text"},
+                        "right": {"kind": "bleed", "photos": [first]}})
+        i = 1
+    while i < n:
+        p = photos[i]
+        if shape(p) in ("landscape", "panorama"):
+            spreads.append({"full": {"kind": "bleed", "photos": [p]}})
+            i += 1
+            continue
+        lk, ln, rk, rn = PORTRAIT_SPREADS[k % len(PORTRAIT_SPREADS)]
+        k += 1
+        need = ln + rn
+        run = []
+        while len(run) < need and i + len(run) < n and shape(photos[i + len(run)]) not in ("landscape", "panorama"):
+            run.append(photos[i + len(run)])
+        if len(run) < need:          # not enough portraits left for this spread
+            if len(run) == 1:
+                lk, ln, rk, rn = "blank", 0, "inset", 1
+            elif len(run) == 2:
+                lk, ln, rk, rn = "bleed", 1, "small", 1
+            else:
+                lk, ln, rk, rn = "stack", 2, "inset", 1
+        spreads.append({"left": {"kind": lk, "photos": run[:ln]},
+                        "right": {"kind": rk, "photos": run[ln:ln + rn]}})
+        i += ln + rn
+    return spreads
+
+
+def render_page(pg, base, n, sec, side):
+    kind = pg.get("kind", "blank")
+    ps = pg.get("photos", [])
+    num = f'<span class="pg-n">{n}</span>'
+    if kind == "text":
+        period = f'<p class="pg-period">{e(sec["period"])}</p>' if sec.get("period") else ""
+        intro = f'<p class="pg-intro">{e(sec["intro"])}</p>' if sec.get("intro") else ""
+        words = f'<p class="pg-intro">{e(pg["text"])}</p>' if pg.get("text") else ""
+        return (f'<div class="pg pg-text {side}"><div class="pg-words">'
+                f'<h2 id="h-{e(sec["slug"])}">{e(sec["title"])}</h2>{period}{intro}{words}</div>{num}</div>')
+    figs = "".join(f'<figure class="pg-photo">{zoomable(p, base, "(min-width: 760px) 50vw, 100vw")}</figure>' for p in ps)
+    caps = " ".join(p["caption"] for p in ps if p.get("caption"))
+    cap = f'<p class="pg-cap">{e(caps)}</p>' if caps else ""
+    return f'<div class="pg pg-{kind} {side}">{figs}{cap}{num}</div>'
+
+
+def render_zine_chapter(sec, base):
+    spreads = sec.get("spreads") or zine_spreads(sec["photos"])
+    out, n = [], 1
+    for sp in spreads:
+        if "full" in sp:
+            out.append(f'<div class="spread full">{render_page(sp["full"], base, f"{n}–{n + 1}", sec, "both")}</div>')
+        else:
+            out.append(f'<div class="spread">{render_page(sp["left"], base, n, sec, "l")}'
+                       f'{render_page(sp["right"], base, n + 1, sec, "r")}</div>')
+        n += 2
+    return f'<div class="zine-ch">{"".join(out)}</div>'
+
+
+
 # ---------------------------------------------------------------- rendering
 
 def render_rows(rows, base):
@@ -256,6 +349,13 @@ def contents(entries, base):
 def section_html(sec, n, base):
     kind = sec.get("kind", "chapter")
     layout = sec.get("layout") or ("flush" if kind == "flush" else "collage")
+    if kind == "chapter" and sec.get("crop", "off") == "off":
+        off_centre(sec["photos"], sec["slug"])
+    if kind == "chapter" and layout == "zine":
+        tone = f' tone-{sec["tone"]}' if sec.get("tone") else ""
+        return (f'<section class="section chapter-zine layout-zine{tone}" id="{e(sec["slug"])}" '
+                f'aria-labelledby="h-{e(sec["slug"])}"><span class="s-n zine-n">{n}</span>'
+                f'{render_zine_chapter(sec, base)}</section>')
     if kind == "spreads":
         inner = render_spreads(sec["photos"], base)
     elif kind == "zine":
@@ -271,7 +371,7 @@ def section_html(sec, n, base):
 </section>"""
 
 
-def page(title, body, base, site, description="", home=False):
+def page(title, body, base, site, description="", home=False, ground=""):
     links = "".join(f'<li><a href="{e(l["url"])}">{e(l["label"])}</a></li>' for l in site.get("links", []))
     mast = "" if home else f"""<header class="masthead">
   <a class="name" href="{base}index.html">{e(site['title'])}</a>
@@ -295,7 +395,7 @@ def page(title, body, base, site, description="", home=False):
 <link rel="preload" href="{base}assets/schibsted-grotesk-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{base}assets/style.css">
 </head>
-<body class="{'home' if home else 'inner'}">
+<body class="{'home' if home else 'inner'}{' ground-' + ground if ground else ''}">
 <a class="skip" href="#main">Skip to the photographs</a>
 {mast}
 <main id="main">
@@ -393,7 +493,8 @@ def build():
         body = section_html(c, n, base).replace('class="section', 'class="section chapter', 1) + nav
         (DOCS / "chapters" / c["slug"]).mkdir(parents=True, exist_ok=True)
         (DOCS / "chapters" / c["slug"] / "index.html").write_text(
-            page(f"{c['title']} | {site['title']}", body, base, site, c.get("intro", "")))
+            page(f"{c['title']} | {site['title']}", body, base, site, c.get("intro", ""),
+                 ground=c.get("ground", "")))
 
     (DOCS / "404.html").write_text(page("Not found | " + site["title"],
         '<section class="missing"><h1>This page isn’t here.</h1><p><a href="/">Go to the contents</a></p></section>', "/", site))

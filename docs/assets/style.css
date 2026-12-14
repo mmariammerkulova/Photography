@@ -22,6 +22,8 @@
   --night-ink: #f1f1f1;
   --night-quiet: #9a9a9a;
   --focus: #2a5bd7;
+  --page: #ffffff;      /* a zine page */
+  --canvas: #ededea;    /* the table the zine lies on */
   --pad: clamp(16px, 3.2vw, 48px);
   --gap: clamp(10px, 1.4vw, 20px);
   --space: clamp(64px, 11vw, 168px);
@@ -190,6 +192,46 @@ p { margin: 0 0 1em; }
 .opening .page:first-child:not(.blank) { box-shadow: inset -10px 0 14px -12px rgba(0,0,0,.45); }
 .opening .page:last-child:not(.blank) { box-shadow: inset 10px 0 14px -12px rgba(0,0,0,.45); }
 
+
+/* ---------- chapters as a zine: spreads of pages lying on a table */
+.ground-off-black {
+  --paper: #121211; --ink: #ebe9e4; --quiet: #8d8b85; --rule: #2b2b29;
+  --page: #1a1a19; --canvas: #121211; --night: #0b0b0a;
+}
+.layout-zine { background: var(--canvas); padding: var(--space) var(--pad); margin-bottom: 0; }
+.zine-n { display: none; }
+.zine-ch { display: grid; gap: clamp(48px, 8vw, 128px); justify-items: center; }
+.spread { display: grid; grid-template-columns: 1fr 1fr; width: min(100%, 1240px); aspect-ratio: 2 / 1.414;
+  box-shadow: 0 1px 2px rgba(0,0,0,.06), 0 24px 48px -30px rgba(0,0,0,.35); }
+.spread.full { grid-template-columns: 1fr; }
+.pg { position: relative; overflow: hidden; background: var(--page); }
+.pg.l { box-shadow: inset -14px 0 18px -16px rgba(0,0,0,.3); }
+.pg.r { box-shadow: inset 14px 0 18px -16px rgba(0,0,0,.3); }
+.pg-photo { position: absolute; margin: 0; overflow: hidden; }
+.pg-photo .zoom, .pg-photo img { width: 100%; height: 100%; }
+.pg-photo img { object-fit: cover; }
+.pg-bleed .pg-photo { inset: 0; }
+.pg-inset .pg-photo { inset: 11% 13% 17% 13%; }
+.pg-small .pg-photo { right: 12%; bottom: 13%; width: 44%; aspect-ratio: 3 / 4; }
+.pg-stack .pg-photo:nth-of-type(1) { left: 9%; top: 8%; width: 54%; aspect-ratio: 3 / 4; }
+.pg-stack .pg-photo:nth-of-type(2) { right: 8%; bottom: 10%; width: 48%; aspect-ratio: 3 / 4; z-index: 1; }
+/* words get a whole page and wide margins, so they never touch a photo */
+.pg-words { position: absolute; inset: 14% 15% 18% 15%; display: flex; flex-direction: column; }
+.pg-words h2 { font-family: var(--serif); font-size: clamp(2rem, 4.2vw, 3.8rem); line-height: 1; margin-bottom: 0.5em; }
+.pg-period { font-size: 0.8125rem; color: var(--quiet); margin-bottom: 2.4em; }
+.pg-intro { font-size: clamp(0.95rem, 1.15vw, 1.0625rem); line-height: 1.6; max-width: 30em; }
+.pg-cap { position: absolute; left: 13%; right: 30%; bottom: 6.5%; margin: 0; font-size: 0.75rem; line-height: 1.4; color: var(--quiet); }
+.pg-bleed .pg-cap { color: #fff; text-shadow: 0 0 10px rgba(0,0,0,.5); left: 5%; bottom: 4%; }
+.pg-n { position: absolute; bottom: 4.5%; font-size: 0.6875rem; color: var(--quiet); font-variant-numeric: tabular-nums; }
+.pg.l .pg-n { left: 6%; }
+.pg.r .pg-n, .pg.both .pg-n { right: 4%; }
+.pg-bleed .pg-n { display: none; }
+.ground-off-black .spread { box-shadow: 0 0 0 1px #222220, 0 24px 48px -30px rgba(0,0,0,.8); }
+.ground-off-black .pg.l { box-shadow: inset -14px 0 18px -16px rgba(0,0,0,.8); }
+.ground-off-black .pg.r { box-shadow: inset 14px 0 18px -16px rgba(0,0,0,.8); }
+.ground-off-black .masthead, .ground-off-black .colophon { background: var(--paper); }
+.ground-off-black .colophon { border-top-color: var(--rule); }
+
 /* ---------- turning the page */
 .turn { display: flex; justify-content: space-between; gap: var(--gap); padding: var(--space) var(--pad); }
 .turn a { text-decoration: none; display: grid; gap: 0.25em; margin-left: auto; text-align: right; }
@@ -253,6 +295,13 @@ p { margin: 0 0 1em; }
   .c-meta { grid-column: 2; padding-bottom: 0.3em; }
   .peek { display: none; }
   .object img { height: auto; max-height: 70vh; }
+  .spread { grid-template-columns: 1fr; aspect-ratio: auto; box-shadow: none; gap: 14px; width: 100%; }
+  .spread .pg { aspect-ratio: 1 / 1.414; box-shadow: 0 1px 2px rgba(0,0,0,.08) !important; }
+  .spread.full .pg { aspect-ratio: 1.414 / 1; }
+  .pg-blank { display: none; }
+  .pg-words { inset: 12% 12% 14% 12%; }
+  .pg-intro { font-size: 0.9375rem; }
+  .zine-ch { gap: 40px; }
   .opening { grid-template-columns: 1fr; width: min(100%, 520px); }
   .page.blank { display: none; }
   .zine { gap: 20px; }

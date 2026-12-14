@@ -227,7 +227,14 @@ p { margin: 0 0 1em; }
 @media (max-width: 759px) {
   .cover .second { display: none; }
   .cover-photos { grid-auto-columns: 100%; }
-  .cover h1 { font-size: clamp(2rem, 9.6vw, 3.4rem); }
+  /* the cover keeps its landscape crop on phones: same framing as on a
+     laptop, scaled down to the screen's width rather than re-cropped tall */
+  .cover { height: auto; min-height: 0; aspect-ratio: 16 / 10; }
+  .cover-type { padding: 10px var(--pad); font-size: 0.6875rem; }
+  .cover h1 { font-size: 9.4vw; }
+  .cover .mid { translate: 0 4.4vw; }
+  .cover .role { font-size: max(0.625rem, 1.5vw); margin-top: 0.7em; }
+  .cover .bl, .cover .br { display: none; }
   .intro p, .s-head > *, .row-text p, .colophon > *, .row > *, .row > figure,
   .row-single .frame, .row-single figcaption { grid-column: 1 / -1 !important; grid-row: auto !important; }
   .s-period { justify-self: start; margin-top: 0.4em; }

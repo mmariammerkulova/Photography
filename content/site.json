@@ -2,7 +2,7 @@
  "title": "Maria Merkulova",
  "domain": "mariamerkulova.com",
  "description": "Photographs by Maria Merkulova: fashion and editorial work from Washington, DC, and the chapters since.",
- "tagline": "Photographs from the places I have lived, kept here as a record of the work and of the years it was made in.",
+ "tagline": "Photographs from when I was a photographer, moved around the globe and now keep for reference. New chapters added as I go.",
  "opening": [
   {
    "file": "cover/cover-01",
@@ -547,6 +547,7 @@
  "cover": {
   "top_left": "Now in Lisbon",
   "bottom_right": "Fashion and personal work since 2017",
-  "tone": "dark"
+  "tone": "dark",
+  "role": "Photographer"
  }
 }

@@ -325,6 +325,7 @@ def cover_html(site, entries):
     lab = site.get("cover", {})
     nav = "".join(f'<li><a href="{h}">{e(s["title"])}</a></li>' for s, h in entries[:6])
     kana = f'<p class="kana" lang="ja">{e(lab["kana"])}</p>' if lab.get("kana") else ""
+    kana += f'<p class="role">{e(lab["role"])}</p>' if lab.get("role") else ""
     tone = " tone-" + lab["tone"] if lab.get("tone") else ""
     return f"""<section class="cover n{len(ops)}{tone}" aria-label="Introduction">
   <div class="cover-photos">{photos}</div>

@@ -1,0 +1,640 @@
+{
+ "title": "Maria Merkulova",
+ "domain": "mariamerkulova.com",
+ "description": "Photographs by Maria Merkulova: fashion and editorial work, press pictures from Washington, DC, a zine made in Abu Dhabi, and the chapters since.",
+ "tagline": "Photographs from the places I have lived, kept here as a record of the work and of the years it was made in.",
+ "opening": {
+  "file": "fashion/fashion-19",
+  "w": 1600,
+  "h": 2400,
+  "orientation": "portrait",
+  "caption": "",
+  "alt": "Two models in long red and yellow tulle dresses on a city rooftop"
+ },
+ "about": [
+  "I was born in Latvia, grew up in Russia, and lived in the United States and in Abu Dhabi before settling near Lisbon.",
+  "In Washington I photographed fashion, beauty and product work between 2017 and 2019, some of it for magazines, and the city's social movements for the press. In Abu Dhabi I made a small black-and-white zine about its buildings and the desert around them. The chapters that follow are added as they happen."
+ ],
+ "links": [
+  {
+   "label": "Instagram",
+   "url": "https://www.instagram.com/merkulova.maria/"
+  },
+  {
+   "label": "Substack",
+   "url": "https://substack.com/@mariamerkulova"
+  }
+ ],
+ "sections": [
+  {
+   "slug": "fashion",
+   "title": "Fashion",
+   "note": "Editorial, beauty and product work",
+   "period": "Washington, DC, 2017–2019",
+   "kind": "feature",
+   "rows": [
+    {
+     "type": "pair",
+     "stagger": true,
+     "photos": [
+      {
+       "file": "fashion/fashion-01",
+       "w": 1600,
+       "h": 2400,
+       "orientation": "portrait",
+       "caption": "",
+       "alt": "Portrait in profile against red, a large pale dahlia tucked behind the ear"
+      },
+      {
+       "file": "fashion/fashion-02",
+       "w": 1714,
+       "h": 2400,
+       "orientation": "portrait",
+       "caption": "",
+       "alt": "Close portrait with wet hair across the face and green eye make-up, against green"
+      }
+     ]
+    },
+    {
+     "type": "single",
+     "side": "left",
+     "photos": [
+      {
+       "file": "fashion/fashion-03",
+       "w": 1600,
+       "h": 2400,
+       "orientation": "portrait",
+       "caption": "",
+       "alt": "Portrait in a gold headdress and gold leaf on the brows, against deep blue"
+      }
+     ]
+    },
+    {
+     "type": "trio",
+     "photos": [
+      {
+       "file": "fashion/fashion-05",
+       "w": 1600,
+       "h": 2400,
+       "orientation": "portrait",
+       "caption": "",
+       "alt": "Two models in knitwear and a mouse-ear hat leaning in a narrow stairwell"
+      },
+      {
+       "file": "fashion/fashion-06",
+       "w": 533,
+       "h": 800,
+       "orientation": "portrait",
+       "caption": "",
+       "alt": "Model in a yellow sweater and mouse-ear hat crouching on a stairwell landing"
+      },
+      {
+       "file": "fashion/fashion-07",
+       "w": 1600,
+       "h": 2400,
+       "orientation": "portrait",
+       "caption": "",
+       "alt": "Two models in black coats and rubber boots in a white corner, one perched on a plinth"
+      }
+     ]
+    },
+    {
+     "type": "pair",
+     "photos": [
+      {
+       "file": "fashion/fashion-04",
+       "w": 1855,
+       "h": 2400,
+       "orientation": "portrait",
+       "caption": "",
+       "alt": "Portrait with a black bob and dark lips, a yellow ribbon tied at the neck, against a painted sky"
+      },
+      {
+       "file": "fashion/fashion-08",
+       "w": 1600,
+       "h": 2400,
+       "orientation": "portrait",
+       "caption": "",
+       "alt": "Profile in near darkness lit by green light, a green hair clip in a long ponytail"
+      }
+     ]
+    },
+    {
+     "type": "single",
+     "side": "right",
+     "photos": [
+      {
+       "file": "fashion/fashion-10",
+       "w": 1855,
+       "h": 2400,
+       "orientation": "portrait",
+       "caption": "",
+       "alt": "Face under a clear sheet mask with painted black and red hair strands"
+      }
+     ]
+    },
+    {
+     "type": "trio",
+     "photos": [
+      {
+       "file": "fashion/fashion-09",
+       "w": 1500,
+       "h": 2250,
+       "orientation": "portrait",
+       "caption": "",
+       "alt": "Profile against warm orange, a woven gold earring"
+      },
+      {
+       "file": "fashion/fashion-11",
+       "w": 1600,
+       "h": 2400,
+       "orientation": "portrait",
+       "caption": "",
+       "alt": "Face in gold light with closed eyes and gold make-up, hands at the cheeks"
+      },
+      {
+       "file": "fashion/fashion-12",
+       "w": 890,
+       "h": 1334,
+       "orientation": "portrait",
+       "caption": "",
+       "alt": "Blonde model in a red sheer turtleneck, red lips, hands at the head"
+      }
+     ]
+    },
+    {
+     "type": "pair",
+     "stagger": true,
+     "photos": [
+      {
+       "file": "fashion/fashion-13",
+       "w": 1600,
+       "h": 2400,
+       "orientation": "portrait",
+       "caption": "",
+       "alt": "Profile with a low bun and pink scarf at the throat, fingertips at the chin"
+      },
+      {
+       "file": "fashion/fashion-16",
+       "w": 1600,
+       "h": 2400,
+       "orientation": "portrait",
+       "caption": "",
+       "alt": "Man leaning on a café table beside a pot of pink flowers, one curl on his forehead"
+      }
+     ]
+    },
+    {
+     "type": "pair",
+     "photos": [
+      {
+       "file": "fashion/fashion-14",
+       "w": 1920,
+       "h": 2400,
+       "orientation": "portrait",
+       "caption": "",
+       "alt": "Two gold wire brooches on the lapels of a camel coat"
+      },
+      {
+       "file": "fashion/fashion-15",
+       "w": 1600,
+       "h": 2400,
+       "orientation": "portrait",
+       "caption": "",
+       "alt": "Pink lisianthus stems lying on a pale pink surface with a pearl earring"
+      }
+     ]
+    },
+    {
+     "type": "pair",
+     "stagger": true,
+     "photos": [
+      {
+       "file": "fashion/fashion-17",
+       "w": 1600,
+       "h": 2400,
+       "orientation": "portrait",
+       "caption": "",
+       "alt": "Woman laughing in a grey linen shirt dress, arms wrapped around herself"
+      },
+      {
+       "file": "fashion/fashion-18",
+       "w": 1600,
+       "h": 2400,
+       "orientation": "portrait",
+       "caption": "",
+       "alt": "Woman walking barefoot in a long linen dress, face tilted up"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Some of this work ran in print. These are the pages as they appeared."
+    },
+    {
+     "type": "trio",
+     "photos": [
+      {
+       "file": "fashion/fashion-20",
+       "w": 1650,
+       "h": 2150,
+       "orientation": "portrait",
+       "caption": "LYUN, issue 2, February 2019",
+       "alt": "Magazine page from LYUN: two models in black coats in a white corner"
+      },
+      {
+       "file": "fashion/fashion-21",
+       "w": 1650,
+       "h": 2150,
+       "orientation": "portrait",
+       "caption": "LYUN, issue 2, February 2019",
+       "alt": "Magazine page from LYUN: two models in a stairwell, one in a mouse-ear hat"
+      },
+      {
+       "file": "fashion/fashion-24",
+       "w": 1841,
+       "h": 2400,
+       "orientation": "portrait",
+       "caption": "Volant, issue 11",
+       "alt": "Magazine page from Volant: woman in a sundress on a busy New York street"
+      }
+     ]
+    },
+    {
+     "type": "wide",
+     "side": "left",
+     "photos": [
+      {
+       "file": "fashion/fashion-22",
+       "w": 2400,
+       "h": 1564,
+       "orientation": "landscape",
+       "caption": "",
+       "alt": "Magazine spread: models in theatrical crowns and patterned costumes"
+      }
+     ]
+    },
+    {
+     "type": "wide",
+     "side": "right",
+     "photos": [
+      {
+       "file": "fashion/fashion-23",
+       "w": 2400,
+       "h": 1564,
+       "orientation": "landscape",
+       "caption": "",
+       "alt": "Magazine spread: models in red hats and appliquéd coats"
+      }
+     ]
+    }
+   ],
+   "photos": [
+    {
+     "file": "fashion/fashion-01",
+     "w": 1600,
+     "h": 2400,
+     "orientation": "portrait",
+     "caption": "",
+     "alt": "Portrait in profile against red, a large pale dahlia tucked behind the ear"
+    },
+    {
+     "file": "fashion/fashion-02",
+     "w": 1714,
+     "h": 2400,
+     "orientation": "portrait",
+     "caption": "",
+     "alt": "Close portrait with wet hair across the face and green eye make-up, against green"
+    },
+    {
+     "file": "fashion/fashion-03",
+     "w": 1600,
+     "h": 2400,
+     "orientation": "portrait",
+     "caption": "",
+     "alt": "Portrait in a gold headdress and gold leaf on the brows, against deep blue"
+    },
+    {
+     "file": "fashion/fashion-05",
+     "w": 1600,
+     "h": 2400,
+     "orientation": "portrait",
+     "caption": "",
+     "alt": "Two models in knitwear and a mouse-ear hat leaning in a narrow stairwell"
+    },
+    {
+     "file": "fashion/fashion-06",
+     "w": 533,
+     "h": 800,
+     "orientation": "portrait",
+     "caption": "",
+     "alt": "Model in a yellow sweater and mouse-ear hat crouching on a stairwell landing"
+    },
+    {
+     "file": "fashion/fashion-07",
+     "w": 1600,
+     "h": 2400,
+     "orientation": "portrait",
+     "caption": "",
+     "alt": "Two models in black coats and rubber boots in a white corner, one perched on a plinth"
+    },
+    {
+     "file": "fashion/fashion-04",
+     "w": 1855,
+     "h": 2400,
+     "orientation": "portrait",
+     "caption": "",
+     "alt": "Portrait with a black bob and dark lips, a yellow ribbon tied at the neck, against a painted sky"
+    },
+    {
+     "file": "fashion/fashion-08",
+     "w": 1600,
+     "h": 2400,
+     "orientation": "portrait",
+     "caption": "",
+     "alt": "Profile in near darkness lit by green light, a green hair clip in a long ponytail"
+    },
+    {
+     "file": "fashion/fashion-10",
+     "w": 1855,
+     "h": 2400,
+     "orientation": "portrait",
+     "caption": "",
+     "alt": "Face under a clear sheet mask with painted black and red hair strands"
+    },
+    {
+     "file": "fashion/fashion-09",
+     "w": 1500,
+     "h": 2250,
+     "orientation": "portrait",
+     "caption": "",
+     "alt": "Profile against warm orange, a woven gold earring"
+    },
+    {
+     "file": "fashion/fashion-11",
+     "w": 1600,
+     "h": 2400,
+     "orientation": "portrait",
+     "caption": "",
+     "alt": "Face in gold light with closed eyes and gold make-up, hands at the cheeks"
+    },
+    {
+     "file": "fashion/fashion-12",
+     "w": 890,
+     "h": 1334,
+     "orientation": "portrait",
+     "caption": "",
+     "alt": "Blonde model in a red sheer turtleneck, red lips, hands at the head"
+    },
+    {
+     "file": "fashion/fashion-13",
+     "w": 1600,
+     "h": 2400,
+     "orientation": "portrait",
+     "caption": "",
+     "alt": "Profile with a low bun and pink scarf at the throat, fingertips at the chin"
+    },
+    {
+     "file": "fashion/fashion-16",
+     "w": 1600,
+     "h": 2400,
+     "orientation": "portrait",
+     "caption": "",
+     "alt": "Man leaning on a café table beside a pot of pink flowers, one curl on his forehead"
+    },
+    {
+     "file": "fashion/fashion-14",
+     "w": 1920,
+     "h": 2400,
+     "orientation": "portrait",
+     "caption": "",
+     "alt": "Two gold wire brooches on the lapels of a camel coat"
+    },
+    {
+     "file": "fashion/fashion-15",
+     "w": 1600,
+     "h": 2400,
+     "orientation": "portrait",
+     "caption": "",
+     "alt": "Pink lisianthus stems lying on a pale pink surface with a pearl earring"
+    },
+    {
+     "file": "fashion/fashion-17",
+     "w": 1600,
+     "h": 2400,
+     "orientation": "portrait",
+     "caption": "",
+     "alt": "Woman laughing in a grey linen shirt dress, arms wrapped around herself"
+    },
+    {
+     "file": "fashion/fashion-18",
+     "w": 1600,
+     "h": 2400,
+     "orientation": "portrait",
+     "caption": "",
+     "alt": "Woman walking barefoot in a long linen dress, face tilted up"
+    },
+    {
+     "file": "fashion/fashion-20",
+     "w": 1650,
+     "h": 2150,
+     "orientation": "portrait",
+     "caption": "LYUN, issue 2, February 2019",
+     "alt": "Magazine page from LYUN: two models in black coats in a white corner"
+    },
+    {
+     "file": "fashion/fashion-21",
+     "w": 1650,
+     "h": 2150,
+     "orientation": "portrait",
+     "caption": "LYUN, issue 2, February 2019",
+     "alt": "Magazine page from LYUN: two models in a stairwell, one in a mouse-ear hat"
+    },
+    {
+     "file": "fashion/fashion-24",
+     "w": 1841,
+     "h": 2400,
+     "orientation": "portrait",
+     "caption": "Volant, issue 11",
+     "alt": "Magazine page from Volant: woman in a sundress on a busy New York street"
+    },
+    {
+     "file": "fashion/fashion-22",
+     "w": 2400,
+     "h": 1564,
+     "orientation": "landscape",
+     "caption": "",
+     "alt": "Magazine spread: models in theatrical crowns and patterned costumes"
+    },
+    {
+     "file": "fashion/fashion-23",
+     "w": 2400,
+     "h": 1564,
+     "orientation": "landscape",
+     "caption": "",
+     "alt": "Magazine spread: models in red hats and appliquéd coats"
+    }
+   ]
+  },
+  {
+   "slug": "washington-dc",
+   "title": "Washington, DC",
+   "note": "Press work",
+   "kind": "spreads",
+   "photos": []
+  },
+  {
+   "slug": "abu-dhabi",
+   "title": "Abu Dhabi",
+   "note": "A zine",
+   "kind": "zine",
+   "intro": "A black-and-white zine about the city's buildings and the desert around them, shown page by page.",
+   "photos": [
+    {
+     "file": "abu-dhabi/abu-dhabi-01",
+     "w": 595,
+     "h": 842,
+     "orientation": "portrait",
+     "caption": "",
+     "alt": "Zine cover: desert grass against rippled sand, titled Abu Dhabi"
+    },
+    {
+     "file": "abu-dhabi/abu-dhabi-02",
+     "w": 595,
+     "h": 842,
+     "orientation": "portrait",
+     "caption": "",
+     "alt": "Page 2 of the Abu Dhabi zine"
+    },
+    {
+     "file": "abu-dhabi/abu-dhabi-03",
+     "w": 595,
+     "h": 842,
+     "orientation": "portrait",
+     "caption": "",
+     "alt": "Page 3 of the Abu Dhabi zine"
+    },
+    {
+     "file": "abu-dhabi/abu-dhabi-04",
+     "w": 595,
+     "h": 842,
+     "orientation": "portrait",
+     "caption": "",
+     "alt": "Page 4 of the Abu Dhabi zine"
+    },
+    {
+     "file": "abu-dhabi/abu-dhabi-05",
+     "w": 595,
+     "h": 842,
+     "orientation": "portrait",
+     "caption": "",
+     "alt": "Page 5 of the Abu Dhabi zine"
+    },
+    {
+     "file": "abu-dhabi/abu-dhabi-06",
+     "w": 595,
+     "h": 842,
+     "orientation": "portrait",
+     "caption": "",
+     "alt": "Page 6 of the Abu Dhabi zine"
+    },
+    {
+     "file": "abu-dhabi/abu-dhabi-07",
+     "w": 595,
+     "h": 842,
+     "orientation": "portrait",
+     "caption": "",
+     "alt": "Page 7 of the Abu Dhabi zine"
+    },
+    {
+     "file": "abu-dhabi/abu-dhabi-08",
+     "w": 595,
+     "h": 842,
+     "orientation": "portrait",
+     "caption": "",
+     "alt": "Page 8 of the Abu Dhabi zine"
+    },
+    {
+     "file": "abu-dhabi/abu-dhabi-09",
+     "w": 595,
+     "h": 842,
+     "orientation": "portrait",
+     "caption": "",
+     "alt": "Page 9 of the Abu Dhabi zine"
+    },
+    {
+     "file": "abu-dhabi/abu-dhabi-10",
+     "w": 595,
+     "h": 842,
+     "orientation": "portrait",
+     "caption": "",
+     "alt": "Page 10 of the Abu Dhabi zine"
+    },
+    {
+     "file": "abu-dhabi/abu-dhabi-11",
+     "w": 595,
+     "h": 842,
+     "orientation": "portrait",
+     "caption": "",
+     "alt": "Page 11 of the Abu Dhabi zine"
+    },
+    {
+     "file": "abu-dhabi/abu-dhabi-12",
+     "w": 595,
+     "h": 842,
+     "orientation": "portrait",
+     "caption": "",
+     "alt": "Page 12 of the Abu Dhabi zine"
+    },
+    {
+     "file": "abu-dhabi/abu-dhabi-13",
+     "w": 595,
+     "h": 842,
+     "orientation": "portrait",
+     "caption": "",
+     "alt": "Page 13 of the Abu Dhabi zine"
+    },
+    {
+     "file": "abu-dhabi/abu-dhabi-14",
+     "w": 595,
+     "h": 842,
+     "orientation": "portrait",
+     "caption": "",
+     "alt": "Page 14 of the Abu Dhabi zine"
+    },
+    {
+     "file": "abu-dhabi/abu-dhabi-15",
+     "w": 595,
+     "h": 842,
+     "orientation": "portrait",
+     "caption": "",
+     "alt": "Page 15 of the Abu Dhabi zine"
+    },
+    {
+     "file": "abu-dhabi/abu-dhabi-16",
+     "w": 595,
+     "h": 842,
+     "orientation": "portrait",
+     "caption": "",
+     "alt": "Page 16 of the Abu Dhabi zine"
+    },
+    {
+     "file": "abu-dhabi/abu-dhabi-17",
+     "w": 595,
+     "h": 842,
+     "orientation": "portrait",
+     "caption": "",
+     "alt": "Page 17 of the Abu Dhabi zine"
+    },
+    {
+     "file": "abu-dhabi/abu-dhabi-18",
+     "w": 595,
+     "h": 842,
+     "orientation": "portrait",
+     "caption": "",
+     "alt": "Page 18 of the Abu Dhabi zine"
+    }
+   ]
+  }
+ ]
+}

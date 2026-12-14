@@ -125,7 +125,7 @@ p { margin: 0 0 1em; }
 /* ---------- shared row grid */
 .row { display: grid; grid-template-columns: repeat(12, 1fr); gap: var(--gap); padding: 0 var(--pad); margin-bottom: clamp(40px, 7vw, 112px); }
 .row > a, .row > figcaption { grid-column: 1 / -1; }
-.zoom { display: block; cursor: zoom-in; }
+.zoom { display: block; cursor: zoom-in; overflow: hidden; }
 .zoom:hover { opacity: 1; }
 .row-text p { grid-column: 2 / 8; font-family: var(--serif); font-size: clamp(1.2rem, 2vw, 1.75rem); line-height: 1.3; max-width: 26em; }
 
@@ -136,7 +136,7 @@ p { margin: 0 0 1em; }
 .layout-flush .row-pair.solo > figure { grid-column: 4 / span 6; }
 .layout-flush .row-pair img { aspect-ratio: 4 / 5; object-fit: cover; object-position: center 25%; }
 .layout-flush .row-trio img { aspect-ratio: 2 / 3; object-fit: cover; object-position: center 25%; }
-.layout-flush .row figure { position: relative; }
+.layout-flush .row figure { position: relative; overflow: hidden; }
 .layout-flush .row figcaption { position: absolute; left: 14px; bottom: 12px; margin: 0; color: #fff; text-shadow: 0 0 12px rgba(0,0,0,.5); }
 .layout-flush .row-text { padding: clamp(40px, 7vw, 112px) var(--pad); }
 .layout-flush .row-full { padding: 0; }

@@ -51,7 +51,13 @@ def img_tag(p, base, sizes="100vw", eager=False, cls=""):
         srcset = f' srcset="{base}photos/{p["file"]}-sm.jpg {sw}w, {big} {p["w"]}w" sizes="{sizes}"'
     load = 'fetchpriority="high"' if eager else 'loading="lazy" decoding="async"'
     c = f' class="{cls}"' if cls else ""
-    pos = f' style="object-position:{e(p["focus"])}"' if p.get("focus") else ""
+    styles = []
+    if p.get("focus"):
+        styles.append(f"object-position:{p['focus']}")
+    if p.get("nudge"):  # a slightly-off crop: small zoom plus an uneven shift
+        n = p["nudge"]
+        styles.append(f"transform:scale({n['scale']}) translate({n['x']}%,{n['y']}%)")
+    pos = f' style="{e(";".join(styles))}"' if styles else ""
     return (f'<img{c} src="{big}"{srcset} width="{p["w"]}" height="{p["h"]}"{pos} '
             f'alt="{e(p.get("alt"))}" {load}>')
 

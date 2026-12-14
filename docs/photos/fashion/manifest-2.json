@@ -1,0 +1,57 @@
+[
+  {
+    "file": "fashion/fashion-25",
+    "w": 1600,
+    "h": 2400,
+    "orientation": "portrait",
+    "taken": null,
+    "camera": null,
+    "source": "01_1L7A6399.jpg",
+    "caption": "",
+    "alt": ""
+  },
+  {
+    "file": "fashion/fashion-26",
+    "w": 1600,
+    "h": 2400,
+    "orientation": "portrait",
+    "taken": null,
+    "camera": null,
+    "source": "02_1L7A4478.jpg",
+    "caption": "",
+    "alt": ""
+  },
+  {
+    "file": "fashion/fashion-27",
+    "w": 2400,
+    "h": 2400,
+    "orientation": "square",
+    "taken": null,
+    "camera": null,
+    "source": "03_IMG_0033.jpg",
+    "caption": "",
+    "alt": ""
+  },
+  {
+    "file": "fashion/fashion-28",
+    "w": 1600,
+    "h": 2400,
+    "orientation": "portrait",
+    "taken": null,
+    "camera": null,
+    "source": "04_1L7A1080.jpg",
+    "caption": "",
+    "alt": ""
+  },
+  {
+    "file": "fashion/fashion-29",
+    "w": 1600,
+    "h": 2400,
+    "orientation": "portrait",
+    "taken": null,
+    "camera": null,
+    "source": "05_1L7A0557.jpg",
+    "caption": "",
+    "alt": ""
+  }
+]

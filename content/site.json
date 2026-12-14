@@ -55,20 +55,25 @@
      "type": "pair",
      "photos": [
       {
-       "file": "fashion/fashion-02",
-       "w": 1714,
-       "h": 2400,
-       "orientation": "portrait",
-       "caption": "",
-       "alt": "Close portrait with wet hair across the face and green eye make-up, against green"
-      },
-      {
        "file": "fashion/fashion-07",
        "w": 1600,
        "h": 2400,
        "orientation": "portrait",
        "caption": "",
        "alt": "Two models in black coats and rubber boots in a white corner, one perched on a plinth"
+      },
+      {
+       "file": "fashion/fashion-28",
+       "w": 1600,
+       "h": 2400,
+       "orientation": "portrait",
+       "alt": "Two models in ivory knit and pale silk at a glass door marked Pull",
+       "caption": "",
+       "nudge": {
+        "scale": 1.119,
+        "x": -2.8,
+        "y": -2.0
+       }
       }
      ]
     },
@@ -84,12 +89,17 @@
        "alt": "Two models in long red and yellow tulle dresses on a city rooftop"
       },
       {
-       "file": "fashion/fashion-01",
+       "file": "fashion/fashion-29",
        "w": 1600,
        "h": 2400,
        "orientation": "portrait",
+       "alt": "Two red-haired models leaning together in pale dresses against a shop window",
        "caption": "",
-       "alt": "Portrait in profile against red, a large pale dahlia tucked behind the ear"
+       "nudge": {
+        "scale": 1.066,
+        "x": 1.4,
+        "y": -1.9
+       }
       }
      ]
     },
@@ -97,12 +107,48 @@
      "type": "pair",
      "photos": [
       {
-       "file": "fashion/fashion-04",
-       "w": 1855,
+       "file": "fashion/fashion-25",
+       "w": 1600,
        "h": 2400,
        "orientation": "portrait",
+       "alt": "Black-and-white: woman with a mass of curls in a black mesh dress, leaning out of a wicker armchair",
        "caption": "",
-       "alt": "Portrait with a black bob and dark lips, a yellow ribbon tied at the neck, against a painted sky"
+       "nudge": {
+        "scale": 1.119,
+        "x": -1.4,
+        "y": 1.5
+       }
+      },
+      {
+       "file": "fashion/fashion-26",
+       "w": 1600,
+       "h": 2400,
+       "orientation": "portrait",
+       "alt": "Black-and-white portrait of a young woman with long dark hair in a white T-shirt",
+       "caption": "",
+       "nudge": {
+        "scale": 1.095,
+        "x": 1.9,
+        "y": -1.7
+       }
+      }
+     ]
+    },
+    {
+     "type": "trio",
+     "photos": [
+      {
+       "file": "fashion/fashion-27",
+       "w": 2400,
+       "h": 2400,
+       "orientation": "square",
+       "alt": "Close portrait in a black mesh hood with grey-black lips, in warm low light",
+       "caption": "",
+       "nudge": {
+        "scale": 1.082,
+        "x": -2.2,
+        "y": 1.0
+       }
       },
       {
        "file": "fashion/fashion-08",
@@ -111,12 +157,28 @@
        "orientation": "portrait",
        "caption": "",
        "alt": "Profile in near darkness lit by green light, a green hair clip in a long ponytail"
+      },
+      {
+       "file": "fashion/fashion-04",
+       "w": 1855,
+       "h": 2400,
+       "orientation": "portrait",
+       "caption": "",
+       "alt": "Portrait with a black bob and dark lips, a yellow ribbon tied at the neck, against a painted sky"
       }
      ]
     },
     {
-     "type": "trio",
+     "type": "pair",
      "photos": [
+      {
+       "file": "fashion/fashion-01",
+       "w": 1600,
+       "h": 2400,
+       "orientation": "portrait",
+       "caption": "",
+       "alt": "Portrait in profile against red, a large pale dahlia tucked behind the ear"
+      },
       {
        "file": "fashion/fashion-09",
        "w": 1500,
@@ -124,7 +186,12 @@
        "orientation": "portrait",
        "caption": "",
        "alt": "Profile against warm orange, a woven gold earring"
-      },
+      }
+     ]
+    },
+    {
+     "type": "pair",
+     "photos": [
       {
        "file": "fashion/fashion-12",
        "w": 890,
@@ -263,20 +330,25 @@
      "focus": "center 38%"
     },
     {
-     "file": "fashion/fashion-02",
-     "w": 1714,
-     "h": 2400,
-     "orientation": "portrait",
-     "caption": "",
-     "alt": "Close portrait with wet hair across the face and green eye make-up, against green"
-    },
-    {
      "file": "fashion/fashion-07",
      "w": 1600,
      "h": 2400,
      "orientation": "portrait",
      "caption": "",
      "alt": "Two models in black coats and rubber boots in a white corner, one perched on a plinth"
+    },
+    {
+     "file": "fashion/fashion-28",
+     "w": 1600,
+     "h": 2400,
+     "orientation": "portrait",
+     "alt": "Two models in ivory knit and pale silk at a glass door marked Pull",
+     "caption": "",
+     "nudge": {
+      "scale": 1.119,
+      "x": -2.8,
+      "y": -2.0
+     }
     },
     {
      "file": "fashion/fashion-19",
@@ -287,12 +359,64 @@
      "alt": "Two models in long red and yellow tulle dresses on a city rooftop"
     },
     {
-     "file": "fashion/fashion-01",
+     "file": "fashion/fashion-29",
+     "w": 1600,
+     "h": 2400,
+     "orientation": "portrait",
+     "alt": "Two red-haired models leaning together in pale dresses against a shop window",
+     "caption": "",
+     "nudge": {
+      "scale": 1.066,
+      "x": 1.4,
+      "y": -1.9
+     }
+    },
+    {
+     "file": "fashion/fashion-25",
+     "w": 1600,
+     "h": 2400,
+     "orientation": "portrait",
+     "alt": "Black-and-white: woman with a mass of curls in a black mesh dress, leaning out of a wicker armchair",
+     "caption": "",
+     "nudge": {
+      "scale": 1.119,
+      "x": -1.4,
+      "y": 1.5
+     }
+    },
+    {
+     "file": "fashion/fashion-26",
+     "w": 1600,
+     "h": 2400,
+     "orientation": "portrait",
+     "alt": "Black-and-white portrait of a young woman with long dark hair in a white T-shirt",
+     "caption": "",
+     "nudge": {
+      "scale": 1.095,
+      "x": 1.9,
+      "y": -1.7
+     }
+    },
+    {
+     "file": "fashion/fashion-27",
+     "w": 2400,
+     "h": 2400,
+     "orientation": "square",
+     "alt": "Close portrait in a black mesh hood with grey-black lips, in warm low light",
+     "caption": "",
+     "nudge": {
+      "scale": 1.082,
+      "x": -2.2,
+      "y": 1.0
+     }
+    },
+    {
+     "file": "fashion/fashion-08",
      "w": 1600,
      "h": 2400,
      "orientation": "portrait",
      "caption": "",
-     "alt": "Portrait in profile against red, a large pale dahlia tucked behind the ear"
+     "alt": "Profile in near darkness lit by green light, a green hair clip in a long ponytail"
     },
     {
      "file": "fashion/fashion-04",
@@ -303,12 +427,12 @@
      "alt": "Portrait with a black bob and dark lips, a yellow ribbon tied at the neck, against a painted sky"
     },
     {
-     "file": "fashion/fashion-08",
+     "file": "fashion/fashion-01",
      "w": 1600,
      "h": 2400,
      "orientation": "portrait",
      "caption": "",
-     "alt": "Profile in near darkness lit by green light, a green hair clip in a long ponytail"
+     "alt": "Portrait in profile against red, a large pale dahlia tucked behind the ear"
     },
     {
      "file": "fashion/fashion-09",

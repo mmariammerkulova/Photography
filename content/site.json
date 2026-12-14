@@ -1,7 +1,7 @@
 {
  "title": "Maria Merkulova",
  "domain": "mariamerkulova.com",
- "description": "Photographs by Maria Merkulova: fashion and editorial work, press pictures from Washington, DC, a zine made in Abu Dhabi, and the chapters since.",
+ "description": "Photographs by Maria Merkulova: fashion and editorial work from Washington, DC, a zine made in Abu Dhabi, and the chapters since.",
  "tagline": "Photographs from the places I have lived, kept here as a record of the work and of the years it was made in.",
  "opening": [
   {
@@ -23,7 +23,7 @@
  ],
  "about": [
   "I was born in Latvia, grew up in Russia, and lived in the United States and in Abu Dhabi before settling near Lisbon.",
-  "In Washington I photographed fashion, beauty and product work between 2017 and 2019, some of it for magazines, and the city's social movements for the press. In Abu Dhabi I made a small black-and-white zine about its buildings and the desert around them. The chapters that follow are added as they happen."
+  "In Washington I photographed fashion, beauty and product work between 2017 and 2019, some of it for magazines. In Abu Dhabi I made a small black-and-white zine about its buildings and the desert around them. The chapters that follow are added as they happen."
  ],
  "links": [
   {
@@ -448,13 +448,6 @@
    "intro": ""
   },
   {
-   "slug": "washington-dc",
-   "title": "Washington, DC",
-   "note": "Press work",
-   "kind": "spreads",
-   "photos": []
-  },
-  {
    "slug": "abu-dhabi",
    "title": "Abu Dhabi",
    "note": "A zine",
@@ -610,6 +603,6 @@
  ],
  "cover": {
   "top_left": "Photographs, Lisbon",
-  "bottom_right": "Fashion, press and personal work since 2017"
+  "bottom_right": "Fashion and personal work since 2017"
  }
 }

@@ -1,0 +1,354 @@
+{
+ "order": 1,
+ "slug": "intermezzo",
+ "title": "Intermezzo",
+ "note": "Abu Dhabi",
+ "layout": "collage",
+ "intro": "",
+ "photos": [
+  {
+   "file": "intermezzo/intermezzo-01",
+   "w": 960,
+   "h": 1280,
+   "orientation": "portrait",
+   "alt": "Abu Dhabi skyline under heavy cloud",
+   "caption": ""
+  },
+  {
+   "file": "intermezzo/intermezzo-02",
+   "w": 1136,
+   "h": 1515,
+   "orientation": "portrait",
+   "alt": "Mountain ridge over a dry valley at dusk",
+   "caption": ""
+  },
+  {
+   "file": "intermezzo/intermezzo-03",
+   "w": 1136,
+   "h": 1515,
+   "orientation": "portrait",
+   "alt": "Butterfly chair on a wooden deck facing the mountains",
+   "caption": ""
+  },
+  {
+   "file": "intermezzo/intermezzo-04",
+   "w": 1136,
+   "h": 1515,
+   "orientation": "portrait",
+   "alt": "Hand reaching through water, lit from above",
+   "caption": ""
+  },
+  {
+   "file": "intermezzo/intermezzo-05",
+   "w": 1136,
+   "h": 1515,
+   "orientation": "portrait",
+   "alt": "Swimming pool at night with towers beyond",
+   "caption": ""
+  },
+  {
+   "file": "intermezzo/intermezzo-06",
+   "w": 1136,
+   "h": 1515,
+   "orientation": "portrait",
+   "alt": "Light falling through a slanted glass atrium",
+   "caption": ""
+  },
+  {
+   "file": "intermezzo/intermezzo-07",
+   "w": 1536,
+   "h": 2048,
+   "orientation": "portrait",
+   "alt": "Ribbed ceiling beams receding down a corridor",
+   "caption": ""
+  },
+  {
+   "file": "intermezzo/intermezzo-08",
+   "w": 1136,
+   "h": 1515,
+   "orientation": "portrait",
+   "alt": "Curved white canopy against a pale sky",
+   "caption": ""
+  },
+  {
+   "file": "intermezzo/intermezzo-09",
+   "w": 1136,
+   "h": 1515,
+   "orientation": "portrait",
+   "alt": "Concrete wall and sky meeting in a sharp diagonal",
+   "caption": ""
+  },
+  {
+   "file": "intermezzo/intermezzo-10",
+   "w": 1136,
+   "h": 1515,
+   "orientation": "portrait",
+   "alt": "Plants behind a glass wall in a narrow passage",
+   "caption": ""
+  },
+  {
+   "file": "intermezzo/intermezzo-11",
+   "w": 1136,
+   "h": 1515,
+   "orientation": "portrait",
+   "alt": "Crane between two towers, seen from below",
+   "caption": ""
+  },
+  {
+   "file": "intermezzo/intermezzo-12",
+   "w": 600,
+   "h": 800,
+   "orientation": "portrait",
+   "alt": "The Mall at World Trade Center Abu Dhabi, looking up",
+   "caption": ""
+  },
+  {
+   "file": "intermezzo/intermezzo-13",
+   "w": 600,
+   "h": 800,
+   "orientation": "portrait",
+   "alt": "Cracked, patterned glass",
+   "caption": ""
+  },
+  {
+   "file": "intermezzo/intermezzo-14",
+   "w": 600,
+   "h": 800,
+   "orientation": "portrait",
+   "alt": "Cables falling through the sky over the city",
+   "caption": ""
+  },
+  {
+   "file": "intermezzo/intermezzo-15",
+   "w": 600,
+   "h": 800,
+   "orientation": "portrait",
+   "alt": "Leaves overhead",
+   "caption": ""
+  },
+  {
+   "file": "intermezzo/intermezzo-16",
+   "w": 1136,
+   "h": 1489,
+   "orientation": "portrait",
+   "alt": "Tiled stairwell turning down out of view",
+   "caption": ""
+  },
+  {
+   "file": "intermezzo/intermezzo-17",
+   "w": 600,
+   "h": 800,
+   "orientation": "portrait",
+   "alt": "Latticed windows around a courtyard",
+   "caption": ""
+  },
+  {
+   "file": "intermezzo/intermezzo-18",
+   "w": 600,
+   "h": 800,
+   "orientation": "portrait",
+   "alt": "Tower with arched supports, seen from its base",
+   "caption": ""
+  },
+  {
+   "file": "intermezzo/intermezzo-19",
+   "w": 1136,
+   "h": 1515,
+   "orientation": "portrait",
+   "alt": "Sail with the number 20 against clouds",
+   "caption": ""
+  },
+  {
+   "file": "intermezzo/intermezzo-20",
+   "w": 571,
+   "h": 800,
+   "orientation": "portrait",
+   "alt": "Wind ripples in sand",
+   "caption": ""
+  },
+  {
+   "file": "intermezzo/intermezzo-21",
+   "w": 1136,
+   "h": 1515,
+   "orientation": "portrait",
+   "alt": "Sail and mast from below",
+   "caption": ""
+  },
+  {
+   "file": "intermezzo/intermezzo-22",
+   "w": 1136,
+   "h": 1515,
+   "orientation": "portrait",
+   "alt": "White plates, cup and vase on a white table",
+   "caption": ""
+  },
+  {
+   "file": "intermezzo/intermezzo-23",
+   "w": 600,
+   "h": 800,
+   "orientation": "portrait",
+   "alt": "Narrow stairs climbing between walls",
+   "caption": ""
+  },
+  {
+   "file": "intermezzo/intermezzo-24",
+   "w": 1136,
+   "h": 852,
+   "orientation": "landscape",
+   "alt": "Diamond-shaped windows throwing light across a floor",
+   "caption": ""
+  },
+  {
+   "file": "intermezzo/intermezzo-25",
+   "w": 1136,
+   "h": 852,
+   "orientation": "landscape",
+   "alt": "Facade of diamond-shaped panels and windows",
+   "caption": ""
+  },
+  {
+   "file": "intermezzo/intermezzo-26",
+   "w": 1136,
+   "h": 748,
+   "orientation": "landscape",
+   "alt": "Underside of a curved canopy over an open plaza",
+   "caption": ""
+  },
+  {
+   "file": "intermezzo/intermezzo-27",
+   "w": 600,
+   "h": 800,
+   "orientation": "portrait",
+   "alt": "Cat on a slanted wall above its own shadow",
+   "caption": ""
+  },
+  {
+   "file": "intermezzo/intermezzo-28",
+   "w": 600,
+   "h": 800,
+   "orientation": "portrait",
+   "alt": "Grid of windows on a tower, looking up",
+   "caption": ""
+  },
+  {
+   "file": "intermezzo/intermezzo-29",
+   "w": 568,
+   "h": 800,
+   "orientation": "portrait",
+   "alt": "People crossing a street between apartment towers",
+   "caption": ""
+  },
+  {
+   "file": "intermezzo/intermezzo-30",
+   "w": 1136,
+   "h": 1515,
+   "orientation": "portrait",
+   "alt": "Stairs descending into a concrete stairwell",
+   "caption": ""
+  },
+  {
+   "file": "intermezzo/intermezzo-31",
+   "w": 534,
+   "h": 800,
+   "orientation": "portrait",
+   "alt": "Palm frond from below",
+   "caption": ""
+  },
+  {
+   "file": "intermezzo/intermezzo-32",
+   "w": 533,
+   "h": 800,
+   "orientation": "portrait",
+   "alt": "Facade grid with one dark window",
+   "caption": ""
+  },
+  {
+   "file": "intermezzo/intermezzo-33",
+   "w": 1136,
+   "h": 1515,
+   "orientation": "portrait",
+   "alt": "Corner building on an empty street",
+   "caption": ""
+  },
+  {
+   "file": "intermezzo/intermezzo-34",
+   "w": 600,
+   "h": 800,
+   "orientation": "portrait",
+   "alt": "Checkerboard facade of windows",
+   "caption": ""
+  },
+  {
+   "file": "intermezzo/intermezzo-35",
+   "w": 600,
+   "h": 800,
+   "orientation": "portrait",
+   "alt": "Twin cylindrical towers above palms",
+   "caption": ""
+  },
+  {
+   "file": "intermezzo/intermezzo-36",
+   "w": 600,
+   "h": 769,
+   "orientation": "portrait",
+   "alt": "Rows of arched windows on a curved building",
+   "caption": ""
+  },
+  {
+   "file": "intermezzo/intermezzo-37",
+   "w": 1136,
+   "h": 1515,
+   "orientation": "portrait",
+   "alt": "Symmetrical entrance between two lamps",
+   "caption": ""
+  },
+  {
+   "file": "intermezzo/intermezzo-38",
+   "w": 600,
+   "h": 800,
+   "orientation": "portrait",
+   "alt": "Glass facade in diagonal lines",
+   "caption": ""
+  },
+  {
+   "file": "intermezzo/intermezzo-39",
+   "w": 1136,
+   "h": 1515,
+   "orientation": "portrait",
+   "alt": "Tower lit at night",
+   "caption": ""
+  },
+  {
+   "file": "intermezzo/intermezzo-40",
+   "w": 533,
+   "h": 800,
+   "orientation": "portrait",
+   "alt": "Folded palm leaf against a pale sky",
+   "caption": ""
+  },
+  {
+   "file": "intermezzo/intermezzo-41",
+   "w": 1136,
+   "h": 1704,
+   "orientation": "portrait",
+   "alt": "Palm leaves over vertical fins",
+   "caption": ""
+  },
+  {
+   "file": "intermezzo/intermezzo-42",
+   "w": 1136,
+   "h": 1704,
+   "orientation": "portrait",
+   "alt": "Lines of light across a facade below arched windows",
+   "caption": ""
+  },
+  {
+   "file": "intermezzo/intermezzo-43",
+   "w": 1136,
+   "h": 1515,
+   "orientation": "portrait",
+   "alt": "A thin line of light at the edge of a dark doorway",
+   "caption": ""
+  }
+ ]
+}

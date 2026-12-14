@@ -27,6 +27,15 @@ DOCS = ROOT / "docs"
 CONTENT = ROOT / "content"
 SRC = ROOT / "src"
 
+import hashlib
+def asset_v(name):
+    """A short hash of an asset, added to its URL so browsers drop old copies."""
+    h = hashlib.sha1((SRC / name).read_bytes())
+    if name == "style.css":  # its font URLs carry the fonts' versions, so include them
+        for f in sorted(SRC.glob("*.woff2")):
+            h.update(f.read_bytes())
+    return h.hexdigest()[:8]
+
 e = lambda s: html.escape(s or "", quote=True)
 
 
@@ -402,13 +411,13 @@ def page(title, body, base, site, description="", home=False, ground=""):
 <meta name="description" content="{e(description or site.get('description'))}">
 <meta property="og:title" content="{e(title)}">
 <meta property="og:image" content="https://{site.get('domain', '')}/photos/{cover['file']}.jpg">
-<link rel="preload" href="{base}assets/dela-gothic-one-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="{base}assets/bodoni-moda-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="{base}assets/schibsted-grotesk-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{base}assets/dela-gothic-one-latin-400-normal.woff2?v={asset_v("dela-gothic-one-latin-400-normal.woff2")}" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{base}assets/bodoni-moda-latin-400-normal.woff2?v={asset_v("bodoni-moda-latin-400-normal.woff2")}" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{base}assets/schibsted-grotesk-latin-400-normal.woff2?v={asset_v("schibsted-grotesk-latin-400-normal.woff2")}" as="font" type="font/woff2" crossorigin>
 <link rel="icon" href="{base}assets/favicon.ico" sizes="any">
 <link rel="icon" href="{base}assets/favicon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="{base}assets/apple-touch-icon.png">
-<link rel="stylesheet" href="{base}assets/style.css">
+<link rel="stylesheet" href="{base}assets/style.css?v={asset_v("style.css")}">
 </head>
 <body class="{'home' if home else 'inner'}{' ground-' + ground if ground else ''}">
 <a class="skip" href="#main">Skip to the photographs</a>
@@ -427,7 +436,7 @@ def page(title, body, base, site, description="", home=False, ground=""):
   <figure><img alt=""><figcaption></figcaption></figure>
   <button class="v-next" type="button" aria-label="Next photograph">Next</button>
 </dialog>
-<script src="{base}assets/site.js" defer></script>
+<script src="{base}assets/site.js?v={asset_v("site.js")}" defer></script>
 </body>
 </html>
 """
@@ -467,6 +476,11 @@ def build():
     (DOCS / "assets").mkdir(parents=True)
     for f in SRC.iterdir():
         shutil.copy(f, DOCS / "assets" / f.name)
+    # point the stylesheet's fonts at versioned URLs too
+    css = (DOCS / "assets" / "style.css").read_text()
+    for f in SRC.glob("*.woff2"):
+        css = css.replace(f"url({f.name})", f"url({f.name}?v={asset_v(f.name)})")
+    (DOCS / "assets" / "style.css").write_text(css)
     # browsers also ask for /favicon.ico at the root
     if (SRC / "favicon.ico").exists():
         shutil.copy(SRC / "favicon.ico", DOCS / "favicon.ico")

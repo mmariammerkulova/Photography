@@ -12,9 +12,9 @@ from fontTools.ttLib.tables import otTables as ot
 LOWER = "aceosuimnrpqgdy"
 # value in font units (2000 per em); negative pulls the pair together
 PAIRS = {
-    "W": (-150, "acegmnopqrsuy"), "V": (-150, "acegmnopqrsuy"),
-    "Y": (-180, "acegmnopqrsuy"), "T": (-130, "acegmnopqrsuy"),
-    "P": (-70, "aceos"), "F": (-60, "aceos"), "K": (-40, "aceo"),
+    "W": (-280, "acegmnopqrsuy"), "V": (-280, "acegmnopqrsuy"),
+    "Y": (-300, "acegmnopqrsuy"), "T": (-200, "acegmnopqrsuy"),
+    "P": (-90, "aceos"), "F": (-80, "aceos"), "K": (-50, "aceo"),
 }
 MARK = "kern_patch"
 

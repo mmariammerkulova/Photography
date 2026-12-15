@@ -43,7 +43,7 @@ Mood words: quiet, editorial, printed, slightly imperfect. Crops are deliberatel
 
 | Role | Face | Size | Notes |
 |---|---|---|---|
-| Name on the cover | Dela Gothic One 400, uppercase | `clamp(2.6rem, 9.4vw, 11rem)`; 9.4vw on phones | only for the name, the role line under it and the masthead name |
+| Name on the cover | Dela Gothic One 400, uppercase | `clamp(2.6rem, 9.4vw, 11rem)`; 10.8vw on phones, 11vw on upright tablets | only for the name, the role line under it and the masthead name |
 | Role line ("Photographer") | Dela Gothic One, uppercase | `clamp(0.95rem, 1.5vw, 1.5rem)` | tracking 0.04em |
 | Section and chapter titles | Bodoni Moda 400 | `clamp(2.4rem, 6vw, 6rem)`; in a zine `clamp(2rem, 4.2vw, 3.8rem)` | line-height 1 |
 | Contents entries | Bodoni Moda 400 | `clamp(2rem, 5.6vw, 5.5rem)` | italic on hover |
@@ -56,7 +56,7 @@ Labels are sentence case. No tracked capitals as eyebrows, no monospace labels.
 
 ## 4. Components
 
-- **Cover**: one photograph, full screen on desktop and a fixed 16:10 band on phones with the same framing; name and role centred and lowered 140px (9.7vw on phones); small labels in the corners invert against the photo.
+- **Cover**: one photograph, full screen everywhere. Desktop and landscape tablets: landscape framing, name and role centred and lowered 140px. Phones: the whole face upright, name and role centred on the neck, 9% of the screen height above the bottom. Upright tablets (600–1199px, portrait): the photo fills the top 73%, the name sits left-aligned on a white band below it. Small labels in the corners invert against the photo.
 - **Contents list**: numbered (chapters are a real sequence), serif titles, note and count on the right, three-photo peek on hover.
 - **Flush grid** (fashion): pairs at 4:5, trios at 2:3, edge to edge, no gaps; full-width "zoomed" close crops at 16:9.
 - **Print band**: tearsheets and spreads as objects on `--night`, label "In print".
@@ -103,7 +103,8 @@ Flat. The only shadows are physical ones: the spine shadow inside a zine spread 
 
 | Breakpoint | Change |
 |---|---|
-| < 760px | Cover becomes a 16:10 band with the same framing; corner labels at the bottom hidden. Grids collapse to one column (flush pairs stay two-up). Zine spreads stack as single pages; blank pages are dropped; full spreads become 1.414:1. Collage pieces alternate left and right at 4/6 width. |
+| 600–1199px, portrait | Cover: photo above, name on a white band below; bottom corner labels hidden. |
+| < 760px | Cover shows the whole face upright, name on the neck; corner labels at the bottom hidden. Grids collapse to one column (flush pairs stay two-up). Zine spreads stack as single pages; blank pages are dropped; full spreads become 1.414:1. Collage pieces alternate left and right at 4/6 width. |
 | ≥ 760px | The layouts as described above. |
 
 ## 9. Agent Prompt Guide

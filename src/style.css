@@ -279,13 +279,12 @@ p { margin: 0 0 1em; }
 @media (max-width: 759px) {
   .cover .second { display: none; }
   .cover-photos { grid-auto-columns: 100%; }
-  /* the cover keeps its landscape crop on phones: same framing as on a
-     laptop, scaled down to the screen's width rather than re-cropped tall */
-  .cover { height: auto; min-height: 0; aspect-ratio: 16 / 10; }
+  /* phones: the whole face, full screen, with the name set on the neck */
+  .cover { height: 100vh; height: 100svh; min-height: 0; }
   .cover-type { padding: 10px var(--pad); font-size: 0.6875rem; }
-  .cover h1 { font-size: 9.4vw; }
-  .cover .mid { translate: 0 9.7vw; }
-  .cover .role { font-size: max(0.625rem, 1.5vw); margin-top: 0.7em; }
+  .cover .mid { align-self: end; translate: none; margin-bottom: 9svh; }
+  .cover h1 { font-size: 10.8vw; line-height: 0.86; }
+  .cover .role { font-size: 3.6vw; margin-top: 1em; }
   .cover .bl, .cover .br { display: none; }
   .intro p, .s-head > *, .row-text p, .colophon > *, .row > *, .row > figure,
   .row-single .frame, .row-single figcaption { grid-column: 1 / -1 !important; grid-row: auto !important; }
@@ -322,4 +321,17 @@ p { margin: 0 0 1em; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .peek { transition: none; }
+}
+
+/* ---------- upright tablets: the photo above, the name on white below
+   (after the phone rules, so it wins for 600–759px upright tablets) */
+@media (min-width: 600px) and (max-width: 1199px) and (orientation: portrait) {
+  .cover { height: 100vh; height: 100svh; min-height: 0; background: var(--paper); }
+  .cover-photos { bottom: 27svh; overflow: hidden; }
+  .cover-photos img { transform: translateX(-3%) scale(1.06); }
+  .cover .mid { align-self: end; text-align: left; translate: none; margin-bottom: 4svh; }
+  .cover h1 { font-size: 11vw; line-height: 0.9; }
+  .cover .role { font-size: clamp(0.95rem, 2.4vw, 1.5rem); margin-top: 1.1em; }
+  .cover-type { padding: 20px var(--pad); font-size: 0.8125rem; }
+  .cover .bl, .cover .br { display: none; }
 }
